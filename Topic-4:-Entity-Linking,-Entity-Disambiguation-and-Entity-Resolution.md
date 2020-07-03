@@ -37,3 +37,4 @@ __Relax the Global Coherence Assumption__
 __Notes__
 1. Candiate Entity Ranking: https://www.jianshu.com/p/90e2c7a5c9f5
 2. http://nlpprogress.com/english/entity_linking.html
+3. Recent Trend for Entity Linking [[Notes](https://github.com/izuna385/EntityLinking_RecentTrend)]
