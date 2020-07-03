@@ -1,5 +1,10 @@
 1. CurEx – A System for Extracting, Curating, and Exploring Domain-Specific Knowledge Graphs from Text [CurEx, CIKM 2018]
-2. Mining Structures of Factual Knowledge from Text: An Effort-Light Approach [PhD Thesis of Prof Xiang Ren]
-3. DeepDive: Incremental Knowledge Base Construction Using DeepDive [VLDB 2015] {[Paper](http://www.vldb.org/pvldb/vol8/p1310-shin.pdf)} {[Slides](https://slideplayer.com/slide/14894493/)}{[Project link](http://deepdive.stanford.edu/)}
+2. Mining Structures of Factual Knowledge from Text: An Effort-Light Approach [[Paper](https://ieeexplore.ieee.org/document/8424572)]
+3. DeepDive: Incremental Knowledge Base Construction Using DeepDive (VLDB 2015) [[Paper](http://www.vldb.org/pvldb/vol8/p1310-shin.pdf)}][[Slides](https://slideplayer.com/slide/14894493/)}{[Project link](http://deepdive.stanford.edu/)]
 > * Distant Supervision; Build a fator graph containing both relation phrases and features.
-4. [AliCoCo](https://github.com/alicogintel/AliCoCo)
+> * DeepDive Project (a good overview to follow the whole KBC pipeline) [[Web](http://deepdive.stanford.edu/)]
+> * DeepDive: A Data Management System for Automatic Knowledge Base Construction. [[Dr.Ce Zhang, Ph.D. Dissertation, University of Wisconsin-Madison, 2015](http://pages.cs.wisc.edu/~czhang/zhang.thesis.pdf)]
+4. AliCoCo [[Paper](https://arxiv.org/pdf/2003.13230.pdf)] [[Github](https://github.com/alicogintel/AliCoCo)]
+
+__Webpages__
+1. Conceptualizing the Knowledge Graph Construction Pipeline [[Web](https://towardsdatascience.com/conceptualizing-the-knowledge-graph-construction-pipeline-33edb25ab831)}
