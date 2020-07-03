@@ -1,9 +1,21 @@
+__Papers__
 1. Knowledge Vault: A Web-Scale Approach to Probabilistic Knowledge Fusion [Knowledge Vault, KDD 2014]
 2. ClusType: Effective Entity Recognition and Typing by Relation Phrase-Based Clustering [ClusType, KDD2015] (Also Relation Clustering) coarse grained entity typing
-3. Label Noise Reduction in Entity Typingby Heterogeneous Partial-Label Embedding [PLE, KDD 2016] fine-grained entity typing
-4. AFET: Automatic Fine-Grained Entity Typing byHierarchical Partial-Label Embedding [AFET, EMNLP 2016] fine-grained entity typing
-5. A survey of named entity recoginition and classification [[Paper](https://nlp.cs.nyu.edu/sekine/papers/li07.pdf)]
-6. No Noun Phrase Left Behind: Detecting and Typing Unlinkable Entities [EMNLP-CoNLL 2012][[Paper](https://aclweb.org/anthology/D12-1082)]
+3. A survey of named entity recognition and classification [[Paper](https://nlp.cs.nyu.edu/sekine/papers/li07.pdf)]
+4. No Noun Phrase Left Behind: Detecting and Typing Unlinkable Entities [EMNLP-CoNLL 2012][[Paper](https://aclweb.org/anthology/D12-1082)]
+5. TextCube: Automated Construction and Multidimensional Exploration (VLDB 2019)
+6. Human-in-the-loop ML Systems for Entity Extraction (KDD 2019), regex+DL, weak label+active learning
+7. Automated phrase mining from massive text corpora (TKDE 2018)
+8. Named entity recognition with document-specific KB tag gazetteers (EMNLP 2015)
+
+__Fine-grained NER or Entity Typing__
+1. Label Noise Reduction in Entity Typing by Heterogeneous Partial-Label Embedding [PLE, KDD 2016] fine-grained entity typing
+2. AFET: Automatic Fine-Grained Entity Typing byHierarchical Partial-Label Embedding [AFET, EMNLP 2016] fine-grained entity typing
+3. Neural Joint Learning for Classifying Wikipedia Articles into Fine-Grained Named Entity Types (PACLIC, 2016)
+
+__Domain Specific NER__
+1. A Hybrid Generative/Discriminative Model for Rapid Prototyping of Domain-Specific Named Entity Recognition (2019)
+2. Learning Named Entity Tagger using Domain-Specific Dictionary (EMNLP 2018) [[Paper]](https://arxiv.org/pdf/1809.03599.pdf) [[Notes]](https://www.zhihu.com/question/294189189/answer/494208998) [[Code]](https://github.com/shangjingbo1226/AutoNER)
 
 __Projects__
 1. https://github.com/kamalkraj/BERT-NER, coarse grained
