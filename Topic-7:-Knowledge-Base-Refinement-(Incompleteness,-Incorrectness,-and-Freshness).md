@@ -1,5 +1,5 @@
 __Survey:__
-1. Knowledge Graph Refinement:A Survey of Approaches and Evaluation Methods
+1. Knowledge Graph Refinement: A Survey of Approaches and Evaluation Methods (Semantic Web 2016)
 
 __Knowledge Base Completion:__
 1. Knowledge base completion via search-based question answering [WWW 2014]{[Paper](https://dl.acm.org/citation.cfm?id=2568032)}
