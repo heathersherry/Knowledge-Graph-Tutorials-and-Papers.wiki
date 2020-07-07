@@ -21,7 +21,7 @@ __Nested NER__
 > * Employing the [EBV - transformed [human B cell line]CELL LINE ]CELL LINE SKW6.4, we demonstrate . . .
 > * . . . [the burial site of [Sheikh Abbad]PERSON ]LOCATION is located...
 1. Nested Named Entity Recognition Revisited (NAACL-HLT 2018)
-2. A Neural Layered Model for Nested Named Entity Recognition (NAACL-HLT 2018) [[Code](https://github.com/ meizhiju/layered-bilstm-crf)]
+2. A Neural Layered Model for Nested Named Entity Recognition (NAACL-HLT 2018) [[Code](https://github.com/meizhiju/layered-bilstm-crf)]
 3. Nested Named Entity Recognition (Stanford)
 4. NNE: A Dataset for Nested Named Entity Recognition in English Newswire (ACL 2019)
 5. Nested Named Entity Recognition via Second-best Sequence Learning and Decoding [[Paper](https://arxiv.org/pdf/1909.02250.pdf)]
