@@ -17,6 +17,11 @@ __Domain Specific NER__
 1. A Hybrid Generative/Discriminative Model for Rapid Prototyping of Domain-Specific Named Entity Recognition (2019)
 2. Learning Named Entity Tagger using Domain-Specific Dictionary (EMNLP 2018) [[Paper]](https://arxiv.org/pdf/1809.03599.pdf) [[Notes]](https://www.zhihu.com/question/294189189/answer/494208998) [[Code]](https://github.com/shangjingbo1226/AutoNER)
 
+__Other NER Topics__
+1. Nested NER: Nested Named Entity Recognition Revisited (NAACL-HLT 2018)
+> * Employing the [EBV - transformed [human B cell line]CELL LINE ]CELL LINE SKW6.4, we demonstrate . . .
+> * . . . [the burial site of [Sheikh Abbad]PERSON ]LOCATION is located...
+
 __Projects__
 1. https://github.com/kamalkraj/BERT-NER, coarse grained
 2. https://github.com/conv1d/bert-fine-grained-ner, fine grained
