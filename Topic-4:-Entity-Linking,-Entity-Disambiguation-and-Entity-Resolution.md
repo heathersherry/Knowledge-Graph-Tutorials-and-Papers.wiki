@@ -35,7 +35,7 @@ __Relax the Global Coherence Assumption__
 4. Pair-Linking for Collective Entity Disambiguation: Two Could Be Better Than All (TKDE 2018)
 
 __Joint NER and EL__
-
+![](figures/joint NER and EL.png)
 1. Joint Learning of Named Entity Recognition and Entity Linking (ACL 2019) [[Paper](https://www.aclweb.org/anthology/P19-2026.pdf)]
 
 __Entity Embeddings (Pre-trained)__
