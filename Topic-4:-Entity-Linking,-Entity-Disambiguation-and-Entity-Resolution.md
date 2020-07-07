@@ -34,6 +34,10 @@ __Relax the Global Coherence Assumption__
 3. Learning Dynamic Context Augmentation for Global Entity Linking (2019), reinforcement learning
 4. Pair-Linking for Collective Entity Disambiguation: Two Could Be Better Than All (TKDE 2018)
 
+__Joint NER and EL__
+
+1. Joint Learning of Named Entity Recognition and Entity Linking (ACL 2019) [[Paper](https://www.aclweb.org/anthology/P19-2026.pdf)]
+
 __Entity Embeddings (Pre-trained)__
 1. Wembedder: Wikidata entity embedding web service [[Intro](https://arxiv.org/pdf/1710.04099.pdf)] [[Github](https://github.com/fnielsen/wembedder)]
 2. Pre-trained embeddings for Wikidata [[Link](https://torchbiggraph.readthedocs.io/en/latest/pretrained_embeddings.html)]
