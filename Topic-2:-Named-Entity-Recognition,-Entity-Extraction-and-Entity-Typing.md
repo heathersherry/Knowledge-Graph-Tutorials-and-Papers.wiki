@@ -18,8 +18,9 @@ __Domain Specific NER__
 2. Learning Named Entity Tagger using Domain-Specific Dictionary (EMNLP 2018) [[Paper]](https://arxiv.org/pdf/1809.03599.pdf) [[Notes]](https://www.zhihu.com/question/294189189/answer/494208998) [[Code]](https://github.com/shangjingbo1226/AutoNER)
 
 __Nested NER__
-> * Employing the [EBV - transformed [human B cell line]CELL LINE ]CELL LINE SKW6.4, we demonstrate . . .
-> * . . . [the burial site of [Sheikh Abbad]PERSON ]LOCATION is located...
+
+<img src="https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers/blob/master/figures/nested_NER.png" width="400"/>
+
 1. Nested Named Entity Recognition Revisited (NAACL-HLT 2018)
 2. A Neural Layered Model for Nested Named Entity Recognition (NAACL-HLT 2018) [[Code](https://github.com/meizhiju/layered-bilstm-crf)]
 3. Nested Named Entity Recognition (Stanford)
