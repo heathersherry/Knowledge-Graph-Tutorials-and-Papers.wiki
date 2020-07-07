@@ -27,6 +27,7 @@ __Global Coherence__
 14. Deep joint entity disambiguation with local neural attention (EMNLP 2017)
 15. Improving entity linking by modeling latent relations between mentions (ACL 2018)
 16. Neural Collective Entity Linking Based on Recurrent Random Walk Network Learning (IJCAI 2019), introduces external knowledge to model the semantic interdependence between different EL decisions
+17. ELDEN: Improved Entity Linking using Densified Knowledge Graphs (NAACL-HLT 2018)
 
 __Relax the Global Coherence Assumption__
 1. Joint entity linking with deep reinforcement learning (WWW 2019), reinforcement learning
@@ -39,6 +40,8 @@ __Joint NER and EL__
 <img src="https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers/blob/master/figures/joint%20NER%20and%20EL.png" width="400"/>
 
 1. Joint Learning of Named Entity Recognition and Entity Linking (ACL 2019) [[Paper](https://www.aclweb.org/anthology/P19-2026.pdf)]
+2. ELDEN: Improved Entity Linking using Densified Knowledge Graphs (NAACL-HLT 2018) [[Paper](https://www.aclweb.org/anthology/N18-1167.pdf)][[Code](https://github.com/priyaradhakrishnan0/ELDEN)]
+>  * supervised EL system, performs mention detection instead of NER
 
 __Entity Embeddings (Pre-trained)__
 1. Wembedder: Wikidata entity embedding web service [[Intro](https://arxiv.org/pdf/1710.04099.pdf)] [[Github](https://github.com/fnielsen/wembedder)]
