@@ -27,7 +27,7 @@ __Global Coherence__
 14. Deep joint entity disambiguation with local neural attention (EMNLP 2017)
 15. Improving entity linking by modeling latent relations between mentions (ACL 2018)
 16. Neural Collective Entity Linking Based on Recurrent Random Walk Network Learning (IJCAI 2019), introduces external knowledge to model the semantic interdependence between different EL decisions
-17. ELDEN: Improved Entity Linking using Densified Knowledge Graphs (NAACL-HLT 2018)
+17. ELDEN: Improved Entity Linking using Densified Knowledge Graphs (NAACL-HLT 2018) [[Paper](https://www.aclweb.org/anthology/N18-1167.pdf)][[Code](https://github.com/priyaradhakrishnan0/ELDEN)], supervised EL system
 
 __Relax the Global Coherence Assumption__
 1. Joint entity linking with deep reinforcement learning (WWW 2019), reinforcement learning
@@ -39,9 +39,21 @@ __Joint NER and EL__
 
 <img src="https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers/blob/master/figures/joint%20NER%20and%20EL.png" width="400"/>
 
+<img src="https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers/blob/master/figures/joint_NER_EL.png" width="800"/>
+
 1. Joint Learning of Named Entity Recognition and Entity Linking (ACL 2019) [[Paper](https://www.aclweb.org/anthology/P19-2026.pdf)]
-2. ELDEN: Improved Entity Linking using Densified Knowledge Graphs (NAACL-HLT 2018) [[Paper](https://www.aclweb.org/anthology/N18-1167.pdf)][[Code](https://github.com/priyaradhakrishnan0/ELDEN)]
->  * supervised EL system, performs mention detection instead of NER
+2. Re-ranking for joint named-entity recognition and linking (CIKM 2013) [[Paper](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.398.9086&rep=rep1&type=pdf)]
+> * The reranking model then chooses among the set of all possible mention and entity link labelings for the whole phrase to determine the best choice.
+> * It can use features for known relationships between the television channel ABC and the television program The_View to encourage these as outputs.
+> * For efficiency, we use the pipeline models to prune the set of all possible candidate mentions and entity links to a manageable size while maintaining high recall. The reranking model can then use more sophisticated features for collective classification over this pruned set.
+> * Rely on existing NER tools. Only NER is beneficial to EL, not vice versa.
+3. To link or not to link? a study on end-to-end tweet entity linking (NAACL 2013)
+> * Only suitable for short-text such as tweets.
+4. Joint entity recognition and disambiguation (EMNLP 2015) [[Paper](https://www.aclweb.org/anthology/D15-1104.pdf)]
+> * NER is beneficial to EL. EL is also beneficial to NER.
+> * Supervised EL system
+5. J-nerd: joint named entity recognition and disambiguation with rich linguistic features (TACL 2016) [[Paper](https://www.aclweb.org/anthology/Q16-1016.pdf)]
+> * Supervised, non-linear probabilistic graphical model that captures mention spans, mention types, and the mapping of mentions to entities in a knowledge base.
 
 __Entity Embeddings (Pre-trained)__
 1. Wembedder: Wikidata entity embedding web service [[Intro](https://arxiv.org/pdf/1710.04099.pdf)] [[Github](https://github.com/fnielsen/wembedder)]
