@@ -8,7 +8,8 @@ __Papers__
 3. Knowledge Base Completion Using Embeddings and Rules (IJCAI 2015) [[Paper](https://www.ijcai.org/Proceedings/15/Papers/264.pdf)]
 4. A Novel Embedding Model for Knowledge Base Completion Based on Convolutional Neural Network (NAACL-HLT 2018) [[Paper](https://www.aclweb.org/anthology/N18-2053.pdf)] [[Code](https://github.com/daiquocnguyen/ConvKB)]
 5. A Capsule Network-based Embedding Model for Knowledge Graph Completion and Search Personalization (NAACL 2019)
-
+6. Data-dependent Learning of Symmetric/Antisymmetric Relations for Knowledge Base Completion (AAAI 2018)
+7. HyperKG: Hyperbolic Knowledge Graph Embeddings for Knowledge Base Completion (2019)
 
 
 __Knowledge Base Population:__
