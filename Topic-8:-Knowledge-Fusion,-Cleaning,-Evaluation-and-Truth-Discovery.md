@@ -26,10 +26,9 @@ __Knowledge Fusion, Cleaning and Evaluation__
 6. Efficient knowledge graph accuracy evaluation (VLDB 2019) [[Link](https://arxiv.org/abs/1907.09657)]
 7. MIDAS: Finding the Right Web Sources to Fill Knowledge Gaps (ICDE 2019)
 
- 
 __Datasets__
 1. Fusion Datasets [[Link](http://lunadong.com/fusionDataSets.htm)]
 
-Notes:
+__Notes__
 1. Data Fusion – Resolving Data Conflicts for Integration [[Tutorial Proposal](http://lunadong.com/publication/fusion_vldbTutorial.pdf)]
 2. Data Integration and Machine Learning: A Natural Synergy
