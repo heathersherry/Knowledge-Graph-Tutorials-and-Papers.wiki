@@ -1,3 +1,7 @@
+__Surveys__
+1. Knowledge graph embedding: A survey of approaches and applications (TKDE 2017)
+2. Knowledge representation learning: A quantitative review (2018)
+
 __General Works__
 1. DeepWalk: Online Learning of Social Representations [DeepWalk, KDD 2014] [Code] (https://github.com/phanein/deepwalk Slides: https://www.slideshare.net/bperz/14-kdddeep-walk-2)
 > * Use a sentence embedding model
