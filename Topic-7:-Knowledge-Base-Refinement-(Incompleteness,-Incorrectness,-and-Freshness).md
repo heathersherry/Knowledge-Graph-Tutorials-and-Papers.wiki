@@ -1,11 +1,29 @@
-__Survey:__
+__Surveys:__
 1. Knowledge Graph Refinement: A Survey of Approaches and Evaluation Methods (Semantic Web 2016)
 
 __Knowledge Base Completion:__
-1. Knowledge base completion via search-based question answering [WWW 2014]{[Paper](https://dl.acm.org/citation.cfm?id=2568032)}
-2. Knowledge base completion via coupled path ranking [ACL 2016]{[Paper](https://www.aclweb.org/anthology/P16-1124)}
+__Papers__
+1. Knowledge base completion via search-based question answering (WWW 2014) [[Paper](https://dl.acm.org/citation.cfm?id=2568032)]
+2. Knowledge base completion via coupled path ranking (ACL 2016) [[Paper](https://www.aclweb.org/anthology/P16-1124)]
+3. Knowledge Base Completion Using Embeddings and Rules (IJCAI 2015) [[Paper](https://www.ijcai.org/Proceedings/15/Papers/264.pdf)]
+4. A Novel Embedding Model for Knowledge Base Completion Based on Convolutional Neural Network (NAACL-HLT 2018) [[Paper](https://www.aclweb.org/anthology/N18-2053.pdf)] [[Code](https://github.com/daiquocnguyen/ConvKB)]
+5. A Capsule Network-based Embedding Model for Knowledge Graph Completion and Search Personalization (NAACL 2019)
+
+
 
 __Knowledge Base Population:__
-1. Overview: https://nlp.stanford.edu/projects/kbp/
-2. Slides of Summary: https://pdfs.semanticscholar.org/8193/1b57a1760a4fc9e8b42065bebcab4cbf164e.pdf
- 
+__Survey, Summary and Notes__
+1. Knowledge Base Population: Successful Approaches and Challenges (ACL 2011)[[Paper](https://www.aclweb.org/anthology/P11-1115.pdf)]
+2. Overview: https://nlp.stanford.edu/projects/kbp/
+3. Slides of Summary: https://pdfs.semanticscholar.org/8193/1b57a1760a4fc9e8b42065bebcab4cbf164e.pdf
+4. Laying the groundwork for knowledge base population: Nine years of linguistic resources for tac kbp (LREC 2018)
+5. Overview of tac-kbp2014 entity discovery and linking tasks (TAC 2014)
+
+__Datasets and Benchmarks__
+1. A Dataset for Web-scale Knowledge Base Population [[Slides](https://pdfs.semanticscholar.org/8193/1b57a1760a4fc9e8b42065bebcab4cbf164e.pdf)]
+2. KnowledgeNet: A Benchmark for Knowledge Base Population (EMNLP 2019) [[Paper, Dataset and Code](https://blog.diffbot.com/knowledgenet-a-benchmark-for-knowledge-base-population/)]
+3. Text Analysis Conference [[Link](https://tac.nist.gov/)]
+
+__Papers__
+1. Entity Disambiguation for Knowledge Base Population (ACL 2010)
+2. Distantly Supervised Web Relation Extraction for Knowledge Base Population [[Paper](http://www.semantic-web-journal.net/system/files/swj885.pdf)]
