@@ -4,7 +4,7 @@ __Surveys__
 3. A survey of techniques for constructing Chinese knowledge graphs and their applications (Sustainability 2018)
 
 __Papers__
-1. DeepDive: Incremental Knowledge Base Construction Using DeepDive (VLDB 2015) [[Paper](http://www.vldb.org/pvldb/vol8/p1310-shin.pdf)}][[Slides](https://slideplayer.com/slide/14894493/)}{[Project link](http://deepdive.stanford.edu/)]
+1. DeepDive: Incremental Knowledge Base Construction Using DeepDive (VLDB 2015) [[Paper](http://www.vldb.org/pvldb/vol8/p1310-shin.pdf)][[Slides](https://slideplayer.com/slide/14894493/)][[Project link](http://deepdive.stanford.edu/)]
 > * Distant Supervision; Build a fator graph containing both relation phrases and features.
 > * DeepDive Project (a good overview to follow the whole KBC pipeline) [[Web](http://deepdive.stanford.edu/)]
 > * DeepDive: A Data Management System for Automatic Knowledge Base Construction. [[Dr.Ce Zhang, Ph.D. Dissertation, University of Wisconsin-Madison, 2015](http://pages.cs.wisc.edu/~czhang/zhang.thesis.pdf)]
