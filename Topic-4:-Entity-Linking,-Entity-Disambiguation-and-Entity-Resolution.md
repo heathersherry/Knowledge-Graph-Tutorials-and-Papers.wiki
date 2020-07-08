@@ -1,5 +1,10 @@
 __Surveys__
 1. Entity Linking with a Knowledge Base: Issues, Techniques, and Solutions (TKDE 2014)
+2. Neural Entity Linking: A Survey of Models based on Deep Learning (2020) [[Paper](https://arxiv.org/pdf/2006.00575.pdf)]
+> * a survey of state-of-the-art neural entity linking models
+> * a survey of entity embedding techniques;
+> * a discussion of recent domain-independent (zero-shot) and cross-lingual EL approaches;
+> * a survey of EL applications to modeling word representations.
 
 __Papers__
 1. Zero-Shot Entity Linking by Reading Entity Descriptions (ACL 2019) [[Paper](https://www.aclweb.org/anthology/P19-1335.pdf)]
@@ -42,18 +47,32 @@ __Joint NER and EL__
 <img src="https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers/blob/master/figures/joint_NER_EL.png" width="800"/>
 
 1. Joint Learning of Named Entity Recognition and Entity Linking (ACL 2019) [[Paper](https://www.aclweb.org/anthology/P19-2026.pdf)]
+> * Multi-task learning of NER and EL based on Stack-LSTM approach.
+> * Supervised EL system with learned features.
+> * Future extension: training entity contextual embeddings and extend it to be cross-lingual.
 2. Re-ranking for joint named-entity recognition and linking (CIKM 2013) [[Paper](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.398.9086&rep=rep1&type=pdf)]
-> * The reranking model then chooses among the set of all possible mention and entity link labelings for the whole phrase to determine the best choice.
-> * It can use features for known relationships between the television channel ABC and the television program The_View to encourage these as outputs.
-> * For efficiency, we use the pipeline models to prune the set of all possible candidate mentions and entity links to a manageable size while maintaining high recall. The reranking model can then use more sophisticated features for collective classification over this pruned set.
+> * The reranking model then chooses among the set of all possible mention and entity link labelings for the whole phrase to determine the best choice. It can use features for known relationships between the television channel ABC and the television program The_View to encourage these as outputs. For efficiency, we use the pipeline models to prune the set of all possible candidate mentions and entity links to a manageable size while maintaining high recall. The reranking model can then use more sophisticated features for collective classification over this pruned set.
 > * Rely on existing NER tools. Only NER is beneficial to EL, not vice versa.
+> * Hand-engineered features.
+> * Uses a large number of heuristically obtained Noun phrase (NP) chunks and word n-grams as additional input to the EL stage.
 3. To link or not to link? a study on end-to-end tweet entity linking (NAACL 2013)
 > * Only suitable for short-text such as tweets.
 4. Joint entity recognition and disambiguation (EMNLP 2015) [[Paper](https://www.aclweb.org/anthology/D15-1104.pdf)]
 > * NER is beneficial to EL. EL is also beneficial to NER.
-> * Supervised EL system
-5. J-nerd: joint named entity recognition and disambiguation with rich linguistic features (TACL 2016) [[Paper](https://www.aclweb.org/anthology/Q16-1016.pdf)]
-> * Supervised, non-linear probabilistic graphical model that captures mention spans, mention types, and the mapping of mentions to entities in a knowledge base.
+> * Supervised EL system.
+> * Hand-engineered features.
+5. J-nerd: joint named entity recognition and disambiguation with rich linguistic features (TACL 2016) [[Paper](https://www.aclweb.org/anthology/Q16-1016.pdf)] [[Code](http://download.mpi-inf.mpg.de/d5/tk/jnerd-tacl.zip)]
+> * Supervised, non-linear probabilistic graphical model that captures mention spans, mention types, and the mapping of mentions to entities in a knowledge base. 
+> * Hand-engineered features.
+> * Relies on fully labeled training data where each tagged entity needs to have an NER and EL label.
+6. A Joint Model for Entity Analysis: Coreference, Typing, and Linking (TACL 2014) [[Paper](https://www.aclweb.org/anthology/Q14-1037.pdf)] [[System](http://nlp.cs.berkeley.edu/projects/entity.shtml)] [[GitHub](https://github.com/gregdurrett/berkeley-entity)]
+> * Joint learning of entity typing, EL, and coreference.
+> * Hand-engineered features.
+7. Contextualized End-to-End Neural Entity Linking [[Paper](https://arxiv.org/pdf/1911.03834.pdf)]
+> * An end-to-end differentiable neural EL model that jointly performs MD and ED, based on BERT, while eliminating external knowledge so that we can study the impact of external knowledge to the EL model.
+8. Noise-robust Named Entity Understanding for Virtual Assistants [[Paper](https://arxiv.org/pdf/2005.14408.pdf)]
+> * Combining NER and EL information in a joint reranking module for noisy spoken language queries in the context of a digital voice assistant, our proposed framework improves accuracy in both tasks.
+
 
 __Entity Embeddings (Pre-trained)__
 1. Wembedder: Wikidata entity embedding web service [[Intro](https://arxiv.org/pdf/1710.04099.pdf)] [[Github](https://github.com/fnielsen/wembedder)]
