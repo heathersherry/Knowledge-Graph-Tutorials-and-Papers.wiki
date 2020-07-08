@@ -2,6 +2,9 @@ __Surveys__
 1. Knowledge graph embedding: A survey of approaches and applications (TKDE 2017)
 2. Knowledge representation learning: A quantitative review (2018)
 
+__Summary__
+1. Some papers on Knowledge Graph Embedding (KGE) [[GitHub](https://github.com/xinguoxia/KGE)]
+
 __General Works__
 1. DeepWalk: Online Learning of Social Representations [DeepWalk, KDD 2014] [Code] (https://github.com/phanein/deepwalk Slides: https://www.slideshare.net/bperz/14-kdddeep-walk-2)
 > * Use a sentence embedding model
@@ -14,6 +17,9 @@ __General Works__
 > * A system that integrates knowledge from different existing KBs
 6. Knowledge Graph Embedding: A Survey of Approaches and Applications {[Paper](https://persagen.com/files/misc/Wang2017Knowledge.pdf)}
 7. Multilingual Knowledge Graph Embedding for Cross-lingual Knowledge Alignment. {[Slides](http://yellowstone.cs.ucla.edu/~muhao/slides/mtranse_slides_short.pdf)}
+8. SimplE Embedding for Link Prediction in Knowledge Graphs
+9. STransE: a novel embedding model of entities and relationships in knowledge bases (NAACL 2016)
+
 
 __Dynamic Embedding__
 1. [g]Dynamic Word Embeddings {[Paper](https://arxiv.org/pdf/1702.08359.pdf)}
