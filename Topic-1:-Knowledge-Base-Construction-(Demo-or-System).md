@@ -11,6 +11,7 @@ __Papers__
 2. Mining Structures of Factual Knowledge from Text: An Effort-Light Approach [[Paper](https://ieeexplore.ieee.org/document/8424572)]
 3. CurEx – A System for Extracting, Curating, and Exploring Domain-Specific Knowledge Graphs from Text (CurEx, CIKM 2018)
 4. AliCoCo [[SIGMOD 2020 Industry Track](https://arxiv.org/pdf/2003.13230.pdf)] [[Github](https://github.com/alicogintel/AliCoCo)]
+5. Personalized Knowledge Graph Summarization: From the Cloud to Your Pocket (ICDM 2019) [[Paper](https://gemslab.github.io/papers/safavi-2019-glimpse.pdf)]
 
 __Webpages__
 1. Conceptualizing the Knowledge Graph Construction Pipeline [[Web](https://towardsdatascience.com/conceptualizing-the-knowledge-graph-construction-pipeline-33edb25ab831)]
