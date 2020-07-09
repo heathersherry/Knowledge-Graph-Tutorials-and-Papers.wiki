@@ -1,3 +1,6 @@
+__Surveys___
+1. Named Entity extraction for Knowledge Graphs: A Literature Overview (IEEE Access 2019)
+
 __Papers__
 1. Knowledge Vault: A Web-Scale Approach to Probabilistic Knowledge Fusion [Knowledge Vault, KDD 2014]
 2. ClusType: Effective Entity Recognition and Typing by Relation Phrase-Based Clustering [ClusType, KDD2015] (Also Relation Clustering) coarse grained entity typing
