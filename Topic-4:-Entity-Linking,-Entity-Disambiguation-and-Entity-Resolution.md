@@ -5,6 +5,7 @@ __Surveys__
 > * a survey of entity embedding techniques;
 > * a discussion of recent domain-independent (zero-shot) and cross-lingual EL approaches;
 > * a survey of EL applications to modeling word representations.
+3. Named Entity extraction for Knowledge Graphs: A Literature Overview (IEEE Access 2019)
 
 __Papers__
 1. Zero-Shot Entity Linking by Reading Entity Descriptions (ACL 2019) [[Paper](https://www.aclweb.org/anthology/P19-1335.pdf)]
