@@ -1,15 +1,15 @@
 __Surveys___
 1. Named Entity extraction for Knowledge Graphs: A Literature Overview (IEEE Access 2019)
+2. A survey of named entity recognition and classification [[Paper](https://nlp.cs.nyu.edu/sekine/papers/li07.pdf)]
 
-__Papers__
+__General NER__
 1. Knowledge Vault: A Web-Scale Approach to Probabilistic Knowledge Fusion [Knowledge Vault, KDD 2014]
 2. ClusType: Effective Entity Recognition and Typing by Relation Phrase-Based Clustering [ClusType, KDD2015] (Also Relation Clustering) coarse grained entity typing
-3. A survey of named entity recognition and classification [[Paper](https://nlp.cs.nyu.edu/sekine/papers/li07.pdf)]
+3. Named entity recognition with document-specific KB tag gazetteers (EMNLP 2015)
 4. No Noun Phrase Left Behind: Detecting and Typing Unlinkable Entities [EMNLP-CoNLL 2012][[Paper](https://aclweb.org/anthology/D12-1082)]
 5. TextCube: Automated Construction and Multidimensional Exploration (VLDB 2019)
 6. Human-in-the-loop ML Systems for Entity Extraction (KDD 2019), regex+DL, weak label+active learning
 7. Automated phrase mining from massive text corpora (TKDE 2018)
-8. Named entity recognition with document-specific KB tag gazetteers (EMNLP 2015)
 
 __Fine-grained NER or Entity Typing__
 1. Label Noise Reduction in Entity Typing by Heterogeneous Partial-Label Embedding [PLE, KDD 2016] fine-grained entity typing
