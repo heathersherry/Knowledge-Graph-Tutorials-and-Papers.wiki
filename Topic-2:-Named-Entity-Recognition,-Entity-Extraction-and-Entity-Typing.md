@@ -31,8 +31,13 @@ __Nested NER__
 5. Nested Named Entity Recognition via Second-best Sequence Learning and Decoding [[Paper](https://arxiv.org/pdf/1909.02250.pdf)]
 
 __Projects__
-1. https://github.com/kamalkraj/BERT-NER, coarse grained
-2. https://github.com/conv1d/bert-fine-grained-ner, fine grained
+1. https://github.com/kamalkraj/BERT-NER, coarse-grained
+2. https://github.com/conv1d/bert-fine-grained-ner, fine-grained
+3. https://github.com/CLUEbenchmark/CLUENER2020, fine-grained
+4. https://github.com/sigamani/ner, fine-grained, Chinese
+5. https://github.com/xiaoling/figer, fine-grained
+6. https://github.com/elenanereiss/Legal-Entity-Recognition, fine-grained
+
 
 __Tutorials__
 1. https://cs230.stanford.edu/blog/namedentity/
