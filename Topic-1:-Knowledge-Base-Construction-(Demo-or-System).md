@@ -12,6 +12,9 @@ __Papers__
 3. CurEx – A System for Extracting, Curating, and Exploring Domain-Specific Knowledge Graphs from Text (CurEx, CIKM 2018)
 4. AliCoCo [[SIGMOD 2020 Industry Track](https://arxiv.org/pdf/2003.13230.pdf)] [[Github](https://github.com/alicogintel/AliCoCo)]
 5. Personalized Knowledge Graph Summarization: From the Cloud to Your Pocket (ICDM 2019) [[Paper](https://gemslab.github.io/papers/safavi-2019-glimpse.pdf)]
+6. YAGO 4: A Reasonable Knowledge Base (ESWC2020)
+7. Deriving Validity Time in Knowledge Graph
 
 __Webpages__
 1. Conceptualizing the Knowledge Graph Construction Pipeline [[Web](https://towardsdatascience.com/conceptualizing-the-knowledge-graph-construction-pipeline-33edb25ab831)]
+2. Topbase [[Web](https://mp.weixin.qq.com/s/Qp6w7uFcgqKXzM7dWhYwFg)]
