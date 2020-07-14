@@ -1,0 +1,9 @@
+__Product KBs__
+1. AutoKnow: Self-Driving Knowledge Collection for Products of Thousands of Types (KDD 2020) [[Paper](https://arxiv.org/pdf/2006.13473.pdf)]
+
+__Product Data Set__
+1.  Web Data Commons - Gold Standard for Product Matching and Product Feature Extraction [[Link](http://webdatacommons.org/productcorpus/)]
+
+__Domain Specific NER__
+1. Learning Named Entity Tagger using Domain-Specific Dictionary [[Paper](https://arxiv.org/pdf/1809.03599.pdf)]
+2. A Hybrid Generative/Discriminative Model for Rapid Prototyping of Domain-Specific Named Entity Recognition [[Paper](https://pdfs.semanticscholar.org/d14d/ece78249b2039aa748bf3c7381653224d345.pdf)]
