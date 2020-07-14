@@ -1,5 +1,8 @@
 __Product KBs__
 1. AutoKnow: Self-Driving Knowledge Collection for Products of Thousands of Types (KDD 2020) [[Paper](https://arxiv.org/pdf/2006.13473.pdf)]
+2. Product Knowledge Graph [[GitHub](https://github.com/liuhuanyong/ProductKnowledgeGraph)]
+3. AliCoCo [[SIGMOD 2020 Industry Track](https://arxiv.org/pdf/2003.13230.pdf)] [[Github](https://github.com/alicogintel/AliCoCo)]
+
 
 __Product Data Set__
 1.  Web Data Commons - Gold Standard for Product Matching and Product Feature Extraction [[Link](http://webdatacommons.org/productcorpus/)]
