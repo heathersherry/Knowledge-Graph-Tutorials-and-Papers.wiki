@@ -3,4 +3,8 @@
 2. CERES: Distantly Supervised Relation Extraction from the Semi-Structured Web [CERES, VLDB 2018]
 3. When Open Information Extraction Meets the Semi-Structured Web [OpenCERES, NAACL 2019]
 4. How to Keep a Knowledge Base Synchronized with Its Encyclopedia Source [IJCAI 2017] [[Notes](https://zhuanlan.zhihu.com/p/30803950)]
-5. 
+5. A Generic Ontology Framework for Indexing Keyword Search on Massive Graphs
+6. KBQA: Learning Question Answering over QA Corpora and Knowledge Bases
+7. Question Answering Over Knowledge Graphs: Question Understanding Via Template Decomposition
+8. BlockChain + KG [[Link](https://mp.weixin.qq.com/s/8arlkjwqUGNfxQKkwbf28g)]
+9. Extending Graph Patterns with Conditions
