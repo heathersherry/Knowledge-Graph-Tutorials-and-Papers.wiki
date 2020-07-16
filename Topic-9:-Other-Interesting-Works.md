@@ -9,3 +9,4 @@
 8. BlockChain + KG [[Link](https://mp.weixin.qq.com/s/8arlkjwqUGNfxQKkwbf28g)]
 9. Extending Graph Patterns with Conditions
 10. SPARQA: Skeleton-based Semantic Parsing for Complex Questions over Knowledge Bases [[Paper](https://arxiv.org/pdf/2003.13956.pdf)]
+11. AIOps + KG [[Link](https://mp.weixin.qq.com/s/50z2fNYBZEsf9C-94L0-QQ)]
