@@ -5,6 +5,8 @@
 4. Improving Multi-hop Question Answering over Knowledge Graphs using Knowledge Base Embeddings (ACL 2020) [[Paper](https://www.aclweb.org/anthology/2020.acl-main.412.pdf)]
 > Efficiency issue.
 
+Consider Combine embedding and subgraph matching for KGQA?
+
 1. A Fresh Look on Knowledge Bases Distilling Named [CIKM 2014] 
 > * Event KB. Each news article is regarded as a event. Build the semantic similarity relations and the tmporal relations between evernts.
 2. CERES: Distantly Supervised Relation Extraction from the Semi-Structured Web [CERES, VLDB 2018]
