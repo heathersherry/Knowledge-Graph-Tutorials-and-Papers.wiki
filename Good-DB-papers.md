@@ -1,0 +1,1 @@
+1. The Community-search Problem and How to Plan a Successful Cocktail Party (KDD 2010) [[Paper](https://users.ics.aalto.fi/gionis/cocktail.pdf)]
