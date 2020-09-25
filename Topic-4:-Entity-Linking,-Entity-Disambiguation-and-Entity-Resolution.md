@@ -13,15 +13,15 @@ __General Papers__
 3. Old is Gold: Linguistic Driven Approach for Entity and Relation Linking of Short Text (NAACL 2019), with Relation Linking
 4. Improving Entity Linking by Modeling Latent Relations between Mentions (ACL 2018)
 5. Entity Linking for Tweets (ACL 2013)
-6. ZeroER: Entity Resolution using Zero Labeled Examples (SIGMOD 2020)
-7. A Comprehensive Benchmark Framework for Active Learning Methods in Entity Matching (SIGMOD 2020)
+6. ZeroER: Entity Resolution using Zero Labeled Examples (SIGMOD 2020)🌟
+7. A Comprehensive Benchmark Framework for Active Learning Methods in Entity Matching (SIGMOD 2020)🌟
 
 __Global Coherence__
 1. Relational Inference for Wikification (ACL 2013)
 2. Robust Disambiguation of Named Entities in Text (EMNLP 2011)
-3. Liege: Link Entities in Web Lists with Knowledge Base (KDD 2012)
+3. Liege: Link Entities in Web Lists with Knowledge Base (KDD 2012)🌟
 4. Collective entity linking in web text: A graph-based method (SIGIR 2011)
-5. Collective Annotation of Wikipedia Entities in Web Text (KDD 2009)
+5. Collective Annotation of Wikipedia Entities in Web Text (KDD 2009)🌟
 6. Local and Global Algorithms for Disambiguation to Wikipedia (ACL 2011)
 7. Learning entity representation for entity disambiguation (ACL 2013)
 8. Robust named entity disambiguation with random walks (Semantic Web 2018)
@@ -34,7 +34,7 @@ __Global Coherence__
 15. Improving entity linking by modeling latent relations between mentions (ACL 2018)
 16. Neural Collective Entity Linking Based on Recurrent Random Walk Network Learning (IJCAI 2019), introduces external knowledge to model the semantic interdependence between different EL decisions
 17. ELDEN: Improved Entity Linking using Densified Knowledge Graphs (NAACL-HLT 2018) [[Paper](https://www.aclweb.org/anthology/N18-1167.pdf)][[Code](https://github.com/priyaradhakrishnan0/ELDEN)], supervised EL system
-18. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) [[Paper](http://www.vldb.org/pvldb/vol13/p1035-lin.pdf)], with relation linking
+18. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) [[Paper](http://www.vldb.org/pvldb/vol13/p1035-lin.pdf)], with relation linking 🌟
 19. Joint Embedding in Named Entity Linking on Sentence Level [[Paper](https://arxiv.org/pdf/2002.04936.pdf)]
 
 
@@ -42,7 +42,7 @@ __Relax the Global Coherence Assumption__
 1. Joint entity linking with deep reinforcement learning (WWW 2019), reinforcement learning
 2. Joint Learning of Local and Global Features for Entity Linking via Neural Networks (COLING 2016), CNN+RNN
 3. Learning Dynamic Context Augmentation for Global Entity Linking (2019), reinforcement learning
-4. Pair-Linking for Collective Entity Disambiguation: Two Could Be Better Than All (TKDE 2018)
+4. Pair-Linking for Collective Entity Disambiguation: Two Could Be Better Than All (TKDE 2018) 🌟
 
 __Joint NER and EL__
 
