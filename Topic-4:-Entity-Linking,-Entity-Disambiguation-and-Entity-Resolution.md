@@ -1,5 +1,5 @@
 __Surveys__
-1. Entity Linking with a Knowledge Base: Issues, Techniques, and Solutions (TKDE 2014) <font color='red'>test blue color font</font>
+1. Entity Linking with a Knowledge Base: Issues, Techniques, and Solutions (TKDE 2014) 🌟
 2. Neural Entity Linking: A Survey of Models based on Deep Learning (2020) [[Paper](https://arxiv.org/pdf/2006.00575.pdf)]
 > * a survey of state-of-the-art neural entity linking models
 > * a survey of entity embedding techniques;
