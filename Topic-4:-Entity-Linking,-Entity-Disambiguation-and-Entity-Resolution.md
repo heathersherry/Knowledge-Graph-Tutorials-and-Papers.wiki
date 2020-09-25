@@ -8,7 +8,7 @@ __Surveys__
 3. Named Entity extraction for Knowledge Graphs: A Literature Overview (IEEE Access 2019)
 
 __General Papers__
-1. Zero-Shot Entity Linking by Reading Entity Descriptions (ACL 2019) [[Paper](https://www.aclweb.org/anthology/P19-1335.pdf)]
+1. Zero-Shot Entity Linking by Reading Entity Descriptions (ACL 2019) [[Paper](https://www.aclweb.org/anthology/P19-1335.pdf)][[Code and Datasets](https://github.com/lajanugen/zeshel)]
 2. Keyphrase Overlap Relatedness for Entity Disambiguation (CIKM 2012), LSH
 3. Old is Gold: Linguistic Driven Approach for Entity and Relation Linking of Short Text (NAACL 2019), with Relation Linking
 4. Improving Entity Linking by Modeling Latent Relations between Mentions (ACL 2018)
