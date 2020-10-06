@@ -14,6 +14,7 @@ __General Papers__
 3. Old is Gold: Linguistic Driven Approach for Entity and Relation Linking of Short Text (NAACL 2019), with Relation Linking
 4. Improving Entity Linking by Modeling Latent Relations between Mentions (ACL 2018)
 5. Entity Linking for Tweets (ACL 2013)
+6. Pangloss: Fast Entity Linking in Noisy Text Environments (KDD 2018) [[Presentation](https://www.kdd.org/kdd2018/accepted-papers/view/pangloss-fast-entity-linking-in-noisy-text-environments)] 🌟
 
 __Global Coherence__
 1. Relational Inference for Wikification (ACL 2013)
