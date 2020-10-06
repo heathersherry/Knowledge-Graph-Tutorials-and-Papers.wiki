@@ -1,8 +1,8 @@
 __Product KBs__
-1. AutoKnow: Self-Driving Knowledge Collection for Products of Thousands of Types (KDD 2020) [[Paper](https://arxiv.org/pdf/2006.13473.pdf)]
+1. AutoKnow: Self-Driving Knowledge Collection for Products of Thousands of Types (KDD 2020) [[Paper](https://arxiv.org/pdf/2006.13473.pdf)]🌟
 2. GoodsKG - a Product Knowledge Graph Project [[GitHub](https://github.com/liuhuanyong/ProductKnowledgeGraph)]
-3. AliCoCo (SIGMOD 2020 Industry Track) [[Paper](https://arxiv.org/pdf/2003.13230.pdf)] [[Github](https://github.com/alicogintel/AliCoCo)]
-4. Product Knowledge Graph Embedding for E-commerce (WSDM 2020) [[Paper](https://arxiv.org/pdf/1911.12481.pdf)]
+3. AliCoCo (SIGMOD 2020 Industry Track) [[Paper](https://arxiv.org/pdf/2003.13230.pdf)] [[Github](https://github.com/alicogintel/AliCoCo)]🌟
+4. Product Knowledge Graph Embedding for E-commerce (WSDM 2020) [[Paper](https://arxiv.org/pdf/1911.12481.pdf)]🌟
 
 
 __Product Data Set__
