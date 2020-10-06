@@ -18,6 +18,7 @@ __General Papers__
 9. Subjective Knowledge Base Construction Powered By Crowdsourcing and Knowledge Base (SIGMOD 2018) [[PDF](https://dl.acm.org/citation.cfm?doid=3183713.3183732)] 🌟
 10. A Demonstration of Sya: A Spatial Probabilistic Knowledge Base Construction System (SIGMOD 2018) [[PDF](https://dl.acm.org/citation.cfm?id=3193558), demo]🌟
 
+
 __Fact Finding__
 1. Maverick: A System for Discovering Exceptional Facts from Knowledge Graphs (VLDB 2018)[[PDF](http://www.vldb.org/pvldb/vol11/p1934-zhang.pdf), demo] 🌟
 2. Maverick: Discovering Exceptional Facts from Knowledge Graphs (VLDB 2018) [[PDF](http://ranger.uta.edu/~cli/pubs/2018/maverick-sigmod18-zhang.pdf)]🌟
