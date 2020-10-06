@@ -12,3 +12,5 @@ __Others__
 4. CERES: Distantly Supervised Relation Extraction from the Semi-Structured Web (CERES, VLDB 2018) 🌟
 5. A Generic Ontology Framework for Indexing Keyword Search on Massive Graphs
 6. Extending Graph Patterns with Conditions
+9. LUSTRE: An Interactive System for Entity Structured Representation and Variant Generation (ICDE 2018) [[PDF](https://nikibhutani.github.io/pdfs/lustre_demo.pdf), demo] 🌟
+10. TableView: A Visual Interface for Generating Preview Tables of Entity Graphs (ICDE 2018) [[PDF](http://ranger.uta.edu/~cli/pubs/2018/tableview-icde18demo-hasani.pdf), demo] 🌟
