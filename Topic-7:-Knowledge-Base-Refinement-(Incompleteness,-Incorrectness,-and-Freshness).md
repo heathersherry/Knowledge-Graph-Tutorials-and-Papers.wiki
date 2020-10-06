@@ -30,5 +30,8 @@ __Papers__
 1. Entity Disambiguation for Knowledge Base Population (ACL 2010)
 2. Distantly Supervised Web Relation Extraction for Knowledge Base Population [[Paper](http://www.semantic-web-journal.net/system/files/swj885.pdf)]
 
+## Knowledge Base Error Detection and Enhancement
+1. Knowledge Base Enhancement via Data Facts and Crowdsourcing (ICDE 2018) [[PDF](https://ieeexplore.ieee.org/document/8509324)] 🌟
+
 ## Knowledge Base Freshness
 1. How to Keep a Knowledge Base Synchronized with Its Encyclopedia Source (IJCAI 2017) [[Notes](https://zhuanlan.zhihu.com/p/30803950)]
