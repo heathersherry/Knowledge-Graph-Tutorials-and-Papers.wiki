@@ -108,3 +108,5 @@ __General Papers__
 11. A Graph-Theoretic Fusion Framework for Unsupervised Entity Resolution (ICDE 2018) [[PDF](http://staff.ustc.edu.cn/~hexn/papers/icde18-entity-resolution.pdf)] 🌟
 12. Enabling Quality Control for Entity Resolution: A Human and Machine Cooperation Framework (ICDE 2018) [[PDF](https://arxiv.org/pdf/1710.00204.pdf)] 🌟
 13. Simplifying Entity Resolution on Web Data with Schema-Agnostic, Non-Iterative Matching (ICDE 2018) [[PDF](http://www.dit.unitn.it/~pavel/OM/articles/Efthymiou_icde18.pdf), short paper] 🌟
+14. Rule-Based Entity Resolution on Database with Hidden Temporal Information (ICDE 2018) 🌟
+15. Matching Heterogeneous Event Data (ICDE 2018) 🌟
