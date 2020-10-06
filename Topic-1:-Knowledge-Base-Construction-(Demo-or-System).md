@@ -4,14 +4,14 @@ __Surveys__
 3. A survey of techniques for constructing Chinese knowledge graphs and their applications (Sustainability 2018)
 
 __Papers__
-1. DeepDive: Incremental Knowledge Base Construction Using DeepDive (VLDB 2015) [[Paper](http://www.vldb.org/pvldb/vol8/p1310-shin.pdf)][[Slides](https://slideplayer.com/slide/14894493/)][[Project link](http://deepdive.stanford.edu/)]
+1. DeepDive: Incremental Knowledge Base Construction Using DeepDive (VLDB 2015) [[Paper](http://www.vldb.org/pvldb/vol8/p1310-shin.pdf)][[Slides](https://slideplayer.com/slide/14894493/)][[Project link](http://deepdive.stanford.edu/)]🌟
 > * Distant Supervision; Build a fator graph containing both relation phrases and features.
 > * DeepDive Project (a good overview to follow the whole KBC pipeline) [[Web](http://deepdive.stanford.edu/)]
 > * DeepDive: A Data Management System for Automatic Knowledge Base Construction. [[Dr.Ce Zhang, Ph.D. Dissertation, University of Wisconsin-Madison, 2015](http://pages.cs.wisc.edu/~czhang/zhang.thesis.pdf)]
 2. Mining Structures of Factual Knowledge from Text: An Effort-Light Approach [[Paper](https://ieeexplore.ieee.org/document/8424572)]
-3. CurEx – A System for Extracting, Curating, and Exploring Domain-Specific Knowledge Graphs from Text (CurEx, CIKM 2018)
-4. AliCoCo [[SIGMOD 2020 Industry Track](https://arxiv.org/pdf/2003.13230.pdf)] [[Github](https://github.com/alicogintel/AliCoCo)]
-5. Personalized Knowledge Graph Summarization: From the Cloud to Your Pocket (ICDM 2019) [[Paper](https://gemslab.github.io/papers/safavi-2019-glimpse.pdf)]
+3. CurEx – A System for Extracting, Curating, and Exploring Domain-Specific Knowledge Graphs from Text (CurEx, CIKM 2018)🌟
+4. AliCoCo [[SIGMOD 2020 Industry Track](https://arxiv.org/pdf/2003.13230.pdf)] [[Github](https://github.com/alicogintel/AliCoCo)]🌟
+5. Personalized Knowledge Graph Summarization: From the Cloud to Your Pocket (ICDM 2019) [[Paper](https://gemslab.github.io/papers/safavi-2019-glimpse.pdf)]🌟
 6. YAGO 4: A Reasonable Knowledge Base (ESWC2020)
 7. Deriving Validity Time in Knowledge Graph
 
