@@ -7,14 +7,13 @@ __Surveys__
 > * a survey of EL applications to modeling word representations.
 3. Named Entity extraction for Knowledge Graphs: A Literature Overview (IEEE Access 2019)
 
+## Entity Linking and Entity Disambiguation
 __General Papers__
 1. Zero-Shot Entity Linking by Reading Entity Descriptions (ACL 2019) [[Paper](https://www.aclweb.org/anthology/P19-1335.pdf)][[Code and Datasets](https://github.com/lajanugen/zeshel)]
 2. Keyphrase Overlap Relatedness for Entity Disambiguation (CIKM 2012), LSH
 3. Old is Gold: Linguistic Driven Approach for Entity and Relation Linking of Short Text (NAACL 2019), with Relation Linking
 4. Improving Entity Linking by Modeling Latent Relations between Mentions (ACL 2018)
 5. Entity Linking for Tweets (ACL 2013)
-6. ZeroER: Entity Resolution using Zero Labeled Examples (SIGMOD 2020)🌟
-7. A Comprehensive Benchmark Framework for Active Learning Methods in Entity Matching (SIGMOD 2020)🌟
 
 __Global Coherence__
 1. Relational Inference for Wikification (ACL 2013)
@@ -36,7 +35,6 @@ __Global Coherence__
 17. ELDEN: Improved Entity Linking using Densified Knowledge Graphs (NAACL-HLT 2018) [[Paper](https://www.aclweb.org/anthology/N18-1167.pdf)][[Code](https://github.com/priyaradhakrishnan0/ELDEN)], supervised EL system
 18. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) [[Paper](http://www.vldb.org/pvldb/vol13/p1035-lin.pdf)], with relation linking 🌟
 19. Joint Embedding in Named Entity Linking on Sentence Level [[Paper](https://arxiv.org/pdf/2002.04936.pdf)]
-
 
 __Relax the Global Coherence Assumption__
 1. Joint entity linking with deep reinforcement learning (WWW 2019), reinforcement learning
@@ -86,7 +84,17 @@ __Entity Embeddings (Pre-trained)__
 3. Pre-trained embeddings [[Link](http://139.129.163.161/index/toolkits)]
 > * 100-dimention and 50-dimention, parsed by numpy.memmap. However, I can only read one float (instead of a vector) for each entity. No sure whether there is mistake.
 
-__Notes__
+__Notes for Entity Linking__
 1. Candiate Entity Ranking: https://www.jianshu.com/p/90e2c7a5c9f5
 2. http://nlpprogress.com/english/entity_linking.html
 3. Recent Trend for Entity Linking [[Notes](https://github.com/izuna385/EntityLinking_RecentTrend)]
+
+## Entity Matching and Entity Resolution
+__General Papers__
+1. ZeroER: Entity Resolution using Zero Labeled Examples (SIGMOD 2020)🌟
+2. A Comprehensive Benchmark Framework for Active Learning Methods in Entity Matching (SIGMOD 2020)🌟
+3. Synthesizing Entity Matching Rules by Examples (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p189-singh.pdf)]🌟
+4. Distributed Representations of Tuples for Entity Resolution (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p1454-ebraheem.pdf)]🌟
+5. A Demonstration of PERC: Probabilistic Entity Resolution With Crowd Errors (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p1922-ke.pdf), demo]🌟
+6. The return of JedAI: End-to-End Entity Resolution for Structured and Semi-Structured Data (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p1950-papadakis.pdf), demo] 🌟
+7. CloudMatcher: A Hands-Off Cloud/Crowd Service for Entity Matching (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p2042-govind.pdf), demo]🌟
