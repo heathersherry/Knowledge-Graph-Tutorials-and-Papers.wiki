@@ -12,6 +12,7 @@ __General Papers__
 5. A Capsule Network-based Embedding Model for Knowledge Graph Completion and Search Personalization (NAACL 2019)
 6. Data-dependent Learning of Symmetric/Antisymmetric Relations for Knowledge Base Completion (AAAI 2018)
 7. HyperKG: Hyperbolic Knowledge Graph Embeddings for Knowledge Base Completion (2019)
+8. Incentive-Based Entity Collection Using Crowdsourcing. (ICDE 2018) [[PDF](http://dbgroup.cs.tsinghua.edu.cn/ligl/papers/icde18-crowdec.pdf)], more similar to a crowdsourcing work 🌟
 
 ## Knowledge Base Population
 __Survey, Summary and Notes__
@@ -31,7 +32,8 @@ __Papers__
 2. Distantly Supervised Web Relation Extraction for Knowledge Base Population [[Paper](http://www.semantic-web-journal.net/system/files/swj885.pdf)]
 
 ## Knowledge Base Error Detection and Enhancement
-1. Knowledge Base Enhancement via Data Facts and Crowdsourcing (ICDE 2018) [[PDF](https://ieeexplore.ieee.org/document/8509324)] 🌟
+1. Knowledge Base Enhancement via Data Facts and Crowdsourcing (ICDE 2018) [[PDF](https://ieeexplore.ieee.org/document/8509324)], more similar to a crowdsourcing work 🌟
+
 
 ## Knowledge Base Freshness
 1. How to Keep a Knowledge Base Synchronized with Its Encyclopedia Source (IJCAI 2017) [[Notes](https://zhuanlan.zhihu.com/p/30803950)]
