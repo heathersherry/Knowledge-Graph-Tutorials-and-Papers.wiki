@@ -8,4 +8,5 @@ __General KGQA__
 6. Answering Natural Language Questions by Subgraph Matching over Knowledge Graphs (TKDE 2018) [[PDF](https://ieeexplore.ieee.org/document/8085196)]
 
 __Some thoughts__
+
 Consider Combine embedding and subgraph matching for KGQA?
