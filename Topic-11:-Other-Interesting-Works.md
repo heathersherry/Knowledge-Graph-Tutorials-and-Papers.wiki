@@ -6,9 +6,9 @@ __KG and Blockchains__
 
 __Others__
 1. AIOps + KG [[Link](https://mp.weixin.qq.com/s/50z2fNYBZEsf9C-94L0-QQ)]
-2. A Fresh Look on Knowledge Bases Distilling Named [CIKM 2014] 
+2. A Fresh Look on Knowledge Bases Distilling Named (CIKM 2014)🌟
 > * Event KB. Each news article is regarded as a event. Build the semantic similarity relations and the tmporal relations between evernts.
-3. When Open Information Extraction Meets the Semi-Structured Web [OpenCERES, NAACL 2019]
-4. CERES: Distantly Supervised Relation Extraction from the Semi-Structured Web [CERES, VLDB 2018]
+3. When Open Information Extraction Meets the Semi-Structured Web (OpenCERES, NAACL 2019)
+4. CERES: Distantly Supervised Relation Extraction from the Semi-Structured Web (CERES, VLDB 2018) 🌟
 5. A Generic Ontology Framework for Indexing Keyword Search on Massive Graphs
 6. Extending Graph Patterns with Conditions
