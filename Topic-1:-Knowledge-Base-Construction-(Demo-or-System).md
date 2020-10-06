@@ -3,7 +3,7 @@ __Surveys__
 2. A Survey on Knowledge Graphs: Representation, Acquisition and Applications (2020) [[Paper](https://arxiv.org/pdf/2002.00388.pdf)]
 3. A survey of techniques for constructing Chinese knowledge graphs and their applications (Sustainability 2018)
 
-__Papers__
+__General Papers__
 1. DeepDive: Incremental Knowledge Base Construction Using DeepDive (VLDB 2015) [[Paper](http://www.vldb.org/pvldb/vol8/p1310-shin.pdf)][[Slides](https://slideplayer.com/slide/14894493/)][[Project link](http://deepdive.stanford.edu/)]🌟
 > * Distant Supervision; Build a fator graph containing both relation phrases and features.
 > * DeepDive Project (a good overview to follow the whole KBC pipeline) [[Web](http://deepdive.stanford.edu/)]
@@ -14,7 +14,14 @@ __Papers__
 5. Personalized Knowledge Graph Summarization: From the Cloud to Your Pocket (ICDM 2019) [[Paper](https://gemslab.github.io/papers/safavi-2019-glimpse.pdf)]🌟
 6. YAGO 4: A Reasonable Knowledge Base (ESWC2020)
 7. Deriving Validity Time in Knowledge Graph
-8. Maverick: A System for Discovering Exceptional Facts from Knowledge Graphs (VLDB 2018)[[PDF](http://www.vldb.org/pvldb/vol11/p1934-zhang.pdf), demo] 🌟
+8. Fonduer: Knowledge Base Construction from Richly Formatted Data (SIGMOD 2018) [[PDF](https://arxiv.org/pdf/1703.05028.pdf)]🌟
+9. Subjective Knowledge Base Construction Powered By Crowdsourcing and Knowledge Base (SIGMOD 2018) [[PDF](https://dl.acm.org/citation.cfm?doid=3183713.3183732)] 🌟
+
+__Fact Finding__
+1. Maverick: A System for Discovering Exceptional Facts from Knowledge Graphs (VLDB 2018)[[PDF](http://www.vldb.org/pvldb/vol11/p1934-zhang.pdf), demo] 🌟
+2. Maverick: Discovering Exceptional Facts from Knowledge Graphs (VLDB 2018) [[PDF](http://ranger.uta.edu/~cli/pubs/2018/maverick-sigmod18-zhang.pdf)]🌟
+3. Subjective Knowledge Base Construction Powered By Crowdsourcing and Knowledge Base (SIGMOD 2018) [[PDF](https://dl.acm.org/citation.cfm?doid=3183713.3183732)] 🌟
+
 
 __Webpages__
 1. Conceptualizing the Knowledge Graph Construction Pipeline [[Web](https://towardsdatascience.com/conceptualizing-the-knowledge-graph-construction-pipeline-33edb25ab831)]
