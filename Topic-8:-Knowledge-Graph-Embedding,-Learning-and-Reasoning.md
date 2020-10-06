@@ -1,5 +1,5 @@
 __Surveys__
-1. Knowledge graph embedding: A survey of approaches and applications (TKDE 2017)
+1. Knowledge graph embedding: A survey of approaches and applications (TKDE 2017)🌟
 2. Knowledge representation learning: A quantitative review (2018) [[Code in this paper](https://github.com/thunlp/OpenKE)]
 3. A Comprehensive Survey of Knowledge Graph Embeddings with Literals: Techniques and Applications (ESWC 2019) [[Paper](http://ceur-ws.org/Vol-2377/paper_4.pdf)]
 4. Knowledge Graph Embedding for Link Prediction: A Comparative Analysis [[Paper](https://arxiv.org/pdf/2002.00819.pdf)]
@@ -8,24 +8,25 @@ __Summary__
 1. Papers, Surveys, and Datasets on Knowledge Graph Embedding (KGE) [[GitHub](https://github.com/xinguoxia/KGE)]
 2. Knowledge Graph Reasoning: Recent Advances (Slides) [[Link](https://sites.cs.ucsb.edu/~william/papers/Part3_KB_Reasoning.pdf)]
 
-__General Works__
-1. DeepWalk: Online Learning of Social Representations [DeepWalk, KDD 2014] [Code] (https://github.com/phanein/deepwalk Slides: https://www.slideshare.net/bperz/14-kdddeep-walk-2)
+__General KG Embedding__
+1. DeepWalk: Online Learning of Social Representations (DeepWalk, KDD 2014) [Code] (https://github.com/phanein/deepwalk Slides: https://www.slideshare.net/bperz/14-kdddeep-walk-2)
 > * Use a sentence embedding model
-2. [g]DeepPath: A Reinforcement Learning Method for Knowledge Graph Reasoning [DeepPath, EMNLP 2017] [Code](https://github.com/xwhan/DeepPath Notes: https://zhuanlan.zhihu.com/p/33536026)
-3. [g]Know-Evolve: Deep Temporal Reasoning for Dynamic Knowledge Graphs [Know-Evolve, ICML 2017]{[Paper](http://proceedings.mlr.press/v70/trivedi17a/trivedi17a.pdf)}{[Code (C++)](https://github.com/rstriv/Know-Evolve)}
-4. [g]Reading and Reasoning with Knowledge Graphs [PhD Thesis of Matthew Gardner] {[Thesis](http://www.cs.cmu.edu/~mg1/thesis.pdf)}
-> * Reasoning, Relation Extraction, Modeling Lexical Semantics 
-5. EventKG: A Multilingual Event-Centric Temporal Knowledge Graph
+2. EventKG: A Multilingual Event-Centric Temporal Knowledge Graph
 > * Has time and location info
 > * A system that integrates knowledge from different existing KBs
-6. Knowledge Graph Embedding: A Survey of Approaches and Applications {[Paper](https://persagen.com/files/misc/Wang2017Knowledge.pdf)}
-7. Multilingual Knowledge Graph Embedding for Cross-lingual Knowledge Alignment. {[Slides](http://yellowstone.cs.ucla.edu/~muhao/slides/mtranse_slides_short.pdf)}
-8. SimplE Embedding for Link Prediction in Knowledge Graphs
-9. STransE: a novel embedding model of entities and relationships in knowledge bases (NAACL 2016)
-
+3. Multilingual Knowledge Graph Embedding for Cross-lingual Knowledge Alignment. [[Slides](http://yellowstone.cs.ucla.edu/~muhao/slides/mtranse_slides_short.pdf)]
+4. SimplE Embedding for Link Prediction in Knowledge Graphs
+5. STransE: a novel embedding model of entities and relationships in knowledge bases (NAACL 2016)
 
 __Dynamic Embedding__
-1. [g]Dynamic Word Embeddings {[Paper](https://arxiv.org/pdf/1702.08359.pdf)}
-2. [g]DYREP: LEARNING REPRESENTATIONS OVER DYNAMIC GRAPHS [ICLR 2019] {[Paper](https://openreview.net/pdf?id=HyePrhR5KX)}
-3. [g]Know-Evolve: Deep Temporal Reasoning for Dynamic Knowledge Graphs [Know-Evolve, ICML 2017]{[Paper](http://proceedings.mlr.press/v70/trivedi17a/trivedi17a.pdf)}{[Code (C++)](https://github.com/rstriv/Know-Evolve)}
-4. [g] Continuous-Time Dynamic Network Embeddings [WWW 2018] {[Paper](http://ryanrossi.com/pubs/nguyen-et-al-WWW18-BigNet.pdf)}
+1. Dynamic Word Embeddings [[Paper](https://arxiv.org/pdf/1702.08359.pdf)]
+2. DYREP: LEARNING REPRESENTATIONS OVER DYNAMIC GRAPHS [ICLR 2019] [[Paper](https://openreview.net/pdf?id=HyePrhR5KX)]
+3. Know-Evolve: Deep Temporal Reasoning for Dynamic Knowledge Graphs [Know-Evolve, ICML 2017][[Paper](http://proceedings.mlr.press/v70/trivedi17a/trivedi17a.pdf)][[Code (C++)](https://github.com/rstriv/Know-Evolve)]
+4. Continuous-Time Dynamic Network Embeddings [WWW 2018] [[Paper](http://ryanrossi.com/pubs/nguyen-et-al-WWW18-BigNet.pdf)]
+
+__KG Reasoning__
+1. Know-Evolve: Deep Temporal Reasoning for Dynamic Knowledge Graphs (Know-Evolve, ICML 2017)[[Paper](http://proceedings.mlr.press/v70/trivedi17a/trivedi17a.pdf)][[Code (C++)](https://github.com/rstriv/Know-Evolve)]
+2. DeepPath: A Reinforcement Learning Method for Knowledge Graph Reasoning (DeepPath, EMNLP 2017) [Code](https://github.com/xwhan/DeepPath Notes: https://zhuanlan.zhihu.com/p/33536026)
+3. Reading and Reasoning with Knowledge Graphs (PhD Thesis of Matthew Gardner) [[Thesis](http://www.cs.cmu.edu/~mg1/thesis.pdf)]
+> * Reasoning, Relation Extraction, Modeling Lexical Semantics 
+4. The Vadalog System:Datalog-based Reasoning for Knowledge Graphs (VLDB 2018)[[PDF](http://www.vldb.org/pvldb/vol11/p975-bellomarini.pdf)]🌟
