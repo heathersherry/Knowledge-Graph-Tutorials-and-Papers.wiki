@@ -4,12 +4,13 @@ __Surveys___
 
 __General NER__
 1. Knowledge Vault: A Web-Scale Approach to Probabilistic Knowledge Fusion [Knowledge Vault, KDD 2014] 🌟
-2. ClusType: Effective Entity Recognition and Typing by Relation Phrase-Based Clustering [ClusType, KDD2015] 🌟 (Also Relation Clustering) coarse grained entity typing 
+2. ClusType: Effective Entity Recognition and Typing by Relation Phrase-Based Clustering [ClusType, KDD2015] (Also Relation Clustering) coarse grained entity typing 🌟 
 3. Named entity recognition with document-specific KB tag gazetteers (EMNLP 2015)
 4. No Noun Phrase Left Behind: Detecting and Typing Unlinkable Entities [EMNLP-CoNLL 2012][[Paper](https://aclweb.org/anthology/D12-1082)]
 5. TextCube: Automated Construction and Multidimensional Exploration (VLDB 2019) 🌟
-6. Human-in-the-loop ML Systems for Entity Extraction (KDD 2019) 🌟, regex+DL, weak label+active learning
+6. Human-in-the-loop ML Systems for Entity Extraction (KDD 2019), regex+DL, weak label+active learning  🌟
 7. Automated phrase mining from massive text corpora (TKDE 2018) 🌟
+8. Predicting Named Entity Location Using Twitter (ICDE 2018) [[PDF](https://ieeexplore.ieee.org/document/8509245)] prediction of the entity city-level location 🌟
 
 __Fine-grained NER or Entity Typing__
 1. Label Noise Reduction in Entity Typing by Heterogeneous Partial-Label Embedding [PLE, KDD 2016] fine-grained entity typing
@@ -38,6 +39,7 @@ __Projects__
 5. https://github.com/xiaoling/figer, fine-grained
 6. https://github.com/elenanereiss/Legal-Entity-Recognition, fine-grained
 
-
 __Tutorials__
 1. https://cs230.stanford.edu/blog/namedentity/
+
+
