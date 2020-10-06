@@ -31,5 +31,6 @@ __KG Reasoning__
 > * Reasoning, Relation Extraction, Modeling Lexical Semantics 
 4. The Vadalog System:Datalog-based Reasoning for Knowledge Graphs (VLDB 2018)[[PDF](http://www.vldb.org/pvldb/vol11/p975-bellomarini.pdf)] 🌟
 
-__Rule Mining in KGs__
+__Rule Mining and Path Finding in KGs__
 1. RuDiK: Rule Discovery in Knowledge Bases (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p1946-ortona.pdf), demo] 🌟
+2. Discovering Diversified Paths in Knowledge Bases (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p2002-aebeloe.pdf), demo] 🌟
