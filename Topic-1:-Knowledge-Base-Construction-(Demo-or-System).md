@@ -14,6 +14,7 @@ __Papers__
 5. Personalized Knowledge Graph Summarization: From the Cloud to Your Pocket (ICDM 2019) [[Paper](https://gemslab.github.io/papers/safavi-2019-glimpse.pdf)]🌟
 6. YAGO 4: A Reasonable Knowledge Base (ESWC2020)
 7. Deriving Validity Time in Knowledge Graph
+8. Maverick: A System for Discovering Exceptional Facts from Knowledge Graphs (VLDB 2018)[[PDF](http://www.vldb.org/pvldb/vol11/p1934-zhang.pdf), demo] 🌟
 
 __Webpages__
 1. Conceptualizing the Knowledge Graph Construction Pipeline [[Web](https://towardsdatascience.com/conceptualizing-the-knowledge-graph-construction-pipeline-33edb25ab831)]
