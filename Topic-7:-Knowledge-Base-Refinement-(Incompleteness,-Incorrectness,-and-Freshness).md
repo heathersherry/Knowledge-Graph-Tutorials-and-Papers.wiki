@@ -3,8 +3,8 @@ __Surveys:__
 2. Revisiting Evaluation of Knowledge Base Completion Models (from https://openreview.net/forum?id=1uufzxsxfL)
 3. An overview of embedding models of entities and relationships for knowledge base completion [[Paper](https://arxiv.org/pdf/1703.08098.pdf)]
 
-__Knowledge Base Completion:__
-__Papers__
+## Knowledge Base Completion
+__General Papers__
 1. Knowledge base completion via search-based question answering (WWW 2014) [[Paper](https://dl.acm.org/citation.cfm?id=2568032)]
 2. Knowledge base completion via coupled path ranking (ACL 2016) [[Paper](https://www.aclweb.org/anthology/P16-1124)]
 3. Knowledge Base Completion Using Embeddings and Rules (IJCAI 2015) [[Paper](https://www.ijcai.org/Proceedings/15/Papers/264.pdf)]
@@ -13,8 +13,7 @@ __Papers__
 6. Data-dependent Learning of Symmetric/Antisymmetric Relations for Knowledge Base Completion (AAAI 2018)
 7. HyperKG: Hyperbolic Knowledge Graph Embeddings for Knowledge Base Completion (2019)
 
-
-__Knowledge Base Population:__
+## Knowledge Base Population
 __Survey, Summary and Notes__
 1. Knowledge Base Population: Successful Approaches and Challenges (ACL 2011)[[Paper](https://www.aclweb.org/anthology/P11-1115.pdf)]
 2. Overview: https://nlp.stanford.edu/projects/kbp/
@@ -30,3 +29,6 @@ __Datasets and Benchmarks__
 __Papers__
 1. Entity Disambiguation for Knowledge Base Population (ACL 2010)
 2. Distantly Supervised Web Relation Extraction for Knowledge Base Population [[Paper](http://www.semantic-web-journal.net/system/files/swj885.pdf)]
+
+## Knowledge Base Freshness
+1. How to Keep a Knowledge Base Synchronized with Its Encyclopedia Source (IJCAI 2017) [[Notes](https://zhuanlan.zhihu.com/p/30803950)]
