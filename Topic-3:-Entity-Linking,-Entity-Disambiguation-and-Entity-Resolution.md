@@ -100,3 +100,5 @@ __General Papers__
 7. CloudMatcher: A Hands-Off Cloud/Crowd Service for Entity Matching (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p2042-govind.pdf), demo]🌟
 8. Robust Entity Resolution using Random Graphs (SIGMOD 2018) [[PDF](https://dl.acm.org/citation.cfm?id=3183755)] 🌟
 9. Deep Learning for Entity Matching: A Design Space Exploration (SIGMOD 2018) [[PDF](http://pages.cs.wisc.edu/~anhai/papers1/deepmatcher-sigmod18.pdf)] 🌟
+10. Schema-Agnostic Progressive Entity Resolution (ICDE 2018) [[PDF](http://www.dit.unitn.it/~pavel/OM/articles/Simonini_icde18.pdf)] 🌟
+
