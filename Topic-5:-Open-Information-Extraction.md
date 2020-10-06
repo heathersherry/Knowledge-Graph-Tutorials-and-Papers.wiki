@@ -22,23 +22,23 @@ __OpenIE Tools__
 > * A set of coherent clauses presenting a simple linguistic structure is derived from the input
 
 __Canonicalization of Open Knowledge Bases, OpenIE Triple Clustering__
-1. Query-Driven On-The-Fly Knowledge Base Construction [QKBfly, VLDB2017] relation
+1. Query-Driven On-The-Fly Knowledge Base Construction [QKBfly, VLDB2017] 🌟 relation
 2. CESI: Canonicalizing Open Knowledge Bases using Embeddings and Side Information [CESI, WWW2018] [Code](https://github.com/malllabiisc/cesi) triple
-3. Canonicalizing Open Knowledge Bases [CIKM 2014] triple
-4. Towards Practical Open Knowledge Base Canonicalization [FAC, CIKM 2018] triple
+3. Canonicalizing Open Knowledge Bases [CIKM 2014] 🌟 triple 
+4. Towards Practical Open Knowledge Base Canonicalization [FAC, CIKM 2018] 🌟 triple
 5. Identifying Relations for Open Information Extraction [ReVerb, EMNLP 2011]  {[Paper](http://www.aclweb.org/anthology/D11-1142)}{[Code](https://github.com/knowitall/reverb)}{[Homepage](http://reverb.cs.washington.edu/)} relation
 > * Mophological Normalization
 6. Open Information Extraction to KBP Relations in 3 Hours [TAC. 2013] {[Paper](https://pdfs.semanticscholar.org/d431/81fa9af5440360d4055e1ce7ddaaa6e82d77.pdf)}
 > * Main idea: relation phrases mapping to KB otology
 > * Manually define a set of rules for each relation, to conduct the mapping
 > * The motivation and error analysis are well written
-7. ClusType: Effective Entity Recognition and Typing by Relation Phrase-Based Clustering [ClusType, KDD2015] 
+7. ClusType: Effective Entity Recognition and Typing by Relation Phrase-Based Clustering [ClusType, KDD2015] 🌟
 > * Relation Clustering: Two relation phrases tend to have similar cluster membershipd, if they have similar (1) strings; (2) context words; and (3) left and right argument type indicators
 8. Unsupervised Methods for Determining Object and Relation Synonyms on the Web [Resolover, JAIR 2009] relation
 9. Relation Extraction with Matrix Fatorization and Universal Schemes [NAACL-HLT 2013] {[Paper](http://www.aclweb.org/anthology/N13-1008)} 
 > * Close to relation clustering
 > * Create a universal scheme by unioning surface form predicates from Open IE and relations in the schemas of pre-existing databbases
-10. Canonicalization of Open Knowledge Bases with Side Information from the Source Text (ICDE 2018)
+10. Canonicalization of Open Knowledge Bases with Side Information from the Source Text (ICDE 2018) 🌟
 11. Canonicalizing Open Knowledge Bases with Multi-Layered Meta-Graph Neural Network [[Paper](https://arxiv.org/pdf/2006.09610.pdf)]
 
 
