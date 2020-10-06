@@ -1,14 +1,14 @@
+__Data Integration and Knowledge Integration__
+1. GeoFlux: Hands-Off Data Integration Leveraging Join Key Knowledge (SIGMOD 2018) [[PDF](http://delivery.acm.org/10.1145/3200000/3193546/p1797-song.pdf?ip=175.159.124.31&id=3193546&acc=ACTIVE%20SERVICE&key=CDD1E79C27AC4E65%2EFC30B8D6EF32B758%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1568296332_96277abaf9c660334cd08dcd854abfc1), demo] 🌟
 
-1. A Fresh Look on Knowledge Bases Distilling Named [CIKM 2014] 
+__KG and Blockchains__
+1. BlockChain + KG [[Link](https://mp.weixin.qq.com/s/8arlkjwqUGNfxQKkwbf28g)]
+
+__Others__
+1. AIOps + KG [[Link](https://mp.weixin.qq.com/s/50z2fNYBZEsf9C-94L0-QQ)]
+2. A Fresh Look on Knowledge Bases Distilling Named [CIKM 2014] 
 > * Event KB. Each news article is regarded as a event. Build the semantic similarity relations and the tmporal relations between evernts.
-2. CERES: Distantly Supervised Relation Extraction from the Semi-Structured Web [CERES, VLDB 2018]
 3. When Open Information Extraction Meets the Semi-Structured Web [OpenCERES, NAACL 2019]
-4. How to Keep a Knowledge Base Synchronized with Its Encyclopedia Source [IJCAI 2017] [[Notes](https://zhuanlan.zhihu.com/p/30803950)]
+4. CERES: Distantly Supervised Relation Extraction from the Semi-Structured Web [CERES, VLDB 2018]
 5. A Generic Ontology Framework for Indexing Keyword Search on Massive Graphs
-6. 
-7. 
-8. BlockChain + KG [[Link](https://mp.weixin.qq.com/s/8arlkjwqUGNfxQKkwbf28g)]
-9. Extending Graph Patterns with Conditions
-10. 
-11. AIOps + KG [[Link](https://mp.weixin.qq.com/s/50z2fNYBZEsf9C-94L0-QQ)]
-
+6. Extending Graph Patterns with Conditions
