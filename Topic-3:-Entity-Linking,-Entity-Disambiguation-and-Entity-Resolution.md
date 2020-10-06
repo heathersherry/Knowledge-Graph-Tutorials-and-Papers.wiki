@@ -15,6 +15,9 @@ __General Papers__
 4. Improving Entity Linking by Modeling Latent Relations between Mentions (ACL 2018)
 5. Entity Linking for Tweets (ACL 2013)
 6. Pangloss: Fast Entity Linking in Noisy Text Environments (KDD 2018) [[Presentation](https://www.kdd.org/kdd2018/accepted-papers/view/pangloss-fast-entity-linking-in-noisy-text-environments)] 🌟
+7. THINKER - Entity Linking System for Turkish Language (TKDE 2018) 🌟
+8. SHINE+: A General Framework for Domain-Specific Entity Linking with Heterogeneous Information Networks (TKDE 2018) 🌟
+
 
 __Global Coherence__
 1. Relational Inference for Wikification (ACL 2013)
