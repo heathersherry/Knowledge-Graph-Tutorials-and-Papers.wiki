@@ -11,6 +11,7 @@ __General NER__
 6. Human-in-the-loop ML Systems for Entity Extraction (KDD 2019), regex+DL, weak label+active learning  🌟
 7. Automated phrase mining from massive text corpora (TKDE 2018) 🌟
 8. Predicting Named Entity Location Using Twitter (ICDE 2018) [[PDF](https://ieeexplore.ieee.org/document/8509245)] prediction of the entity city-level location 🌟
+9. How to Invest my Time: Lessons from HITL Entity Extraction [[Presentation](https://www.kdd.org/kdd2019/accepted-papers/view/how-to-invest-my-time-lessons-from-hitl-entity-extraction), applied science track] (KDD 2019) 🌟
 
 __Fine-grained NER or Entity Typing__
 1. Label Noise Reduction in Entity Typing by Heterogeneous Partial-Label Embedding [PLE, KDD 2016] fine-grained entity typing
