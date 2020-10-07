@@ -18,6 +18,7 @@ __General Papers__
 9. Subjective Knowledge Base Construction Powered By Crowdsourcing and Knowledge Base (SIGMOD 2018) [[PDF](https://dl.acm.org/citation.cfm?doid=3183713.3183732)] 🌟
 10. A Demonstration of Sya: A Spatial Probabilistic Knowledge Base Construction System (SIGMOD 2018) [[PDF](https://dl.acm.org/citation.cfm?id=3193558), demo]🌟
 11. Subjective Databases [[PDF](https://arxiv.org/pdf/1902.09661.pdf)] (VLDB 2019)🌟
+12. Constructing High Precision Knowledge Bases with Subjective and Factual Attributes [[Paper](https://arxiv.org/pdf/1905.12807.pdf), [Presentation](https://www.kdd.org/kdd2019/accepted-papers/view/constructing-high-precision-knowledge-bases-with-subjective-and-factual-att), applied science track] (KDD 2019)
 
 
 __Fact Finding__
