@@ -32,7 +32,8 @@ __Knowledge Fusion, Cleaning and Evaluation__
 11. Normalization of Duplicate Records from Multiple Sources (TKDE 2019) 🌟
 12. Selecting Data to Clean for Fact Checking: Minimizing Uncertainty vs. Maximizing Surprise (VLDB 2020) 🌟
 13. Learning Over Dirty Data Without Cleaning [[Paper](https://doi.org/10.1145/3318464.3389708)] (SIGMOD 2020) 🌟
-
+14. CoClean: Collaborative Data Cleaning [[Paper](https://doi.org/10.1145/3318464.3384698)] (SIGMOD 2020, demo) 🌟
+15. T-REx: Table Repair Explanations [[Paper](https://doi.org/10.1145/3318464.3384700)] (SIGMOD 2020, demo) 🌟
 __Datasets__
 1. Fusion Datasets [[Link](http://lunadong.com/fusionDataSets.htm)]
 
