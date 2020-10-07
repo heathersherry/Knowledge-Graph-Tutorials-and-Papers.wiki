@@ -20,3 +20,4 @@ __Others__
 12. Embedded Functional Dependencies and Data-completeness Tailored Database Design [[PDF](http://www.vldb.org/pvldb/vol12/p1458-wei.pdf)] (VLDB 2019) 🌟
 13. Tutorial: Combating Fake News: A Data Management and Mining Perspective [[Link](https://combatingfakenewstutorial.github.io/vldb19.html)] (VLDB 2019) 🌟
 14. Tutorial: Data Lake Management: Challenges and Opportunities [[Link](https://rjmillerlab.github.io/data-lake-tutorial-slides/)] (VLDB 2019) 🌟
+15. Spade: A Modular Framework for Analytical Exploration of RDF Graphs [[PDF](http://www.vldb.org/pvldb/vol12/p1926-diao.pdf), demo] (VLDB 2019) 🌟
