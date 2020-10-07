@@ -94,7 +94,7 @@ __Notes for Entity Linking__
 2. http://nlpprogress.com/english/entity_linking.html
 3. Recent Trend for Entity Linking [[Notes](https://github.com/izuna385/EntityLinking_RecentTrend)]
 
-## Entity Matching and Entity Resolution
+## Entity Resolution, Entity Matching and Entity Alignment
 __General Papers__
 1. ZeroER: Entity Resolution using Zero Labeled Examples (SIGMOD 2020)🌟
 2. A Comprehensive Benchmark Framework for Active Learning Methods in Entity Matching (SIGMOD 2020)🌟
@@ -119,3 +119,4 @@ __General Papers__
 21. Top-K Entity Resolution with Adaptive Locality-Sensitive Hashing [[Paper](https://ieeexplore.ieee.org/document/8731463), short paper] (ICDE 2019) 🌟
 22. Schema-Agnostic Progressive Entity Resolution (TKDE 2019) 🌟
 23. Knowledge Translation [[Technical Report](https://arxiv.org/pdf/2008.01208.pdf)] (VLDB 2020) 🌟
+24. A Benchmarking Study of Embedding-based Entity Alignment for Knowledge Graphs (VLDB 2020) 🌟
