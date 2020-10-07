@@ -1,5 +1,6 @@
 __Domain-Specific KBs__
 1. Towards the Completion of a Domain-Specific Knowledge Base with Emerging Query Terms [[PDF](https://ieeexplore.ieee.org/abstract/document/8731487)] (ICDE 2019) 🌟 
+2. Demonstrating Spindra: A Geographic Knowledge Graph Management System [[PDF](http://www.public.asu.edu/~jiayu2/geospark/publication/spindra-icde2019-demo.pdf), demo] (ICDE 2019) 🌟 
 
 __Product KBs__
 1. AutoKnow: Self-Driving Knowledge Collection for Products of Thousands of Types (KDD 2020) [[Paper](https://arxiv.org/pdf/2006.13473.pdf)]🌟
