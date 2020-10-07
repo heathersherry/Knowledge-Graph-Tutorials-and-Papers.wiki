@@ -110,3 +110,4 @@ __General Papers__
 13. Simplifying Entity Resolution on Web Data with Schema-Agnostic, Non-Iterative Matching (ICDE 2018) [[PDF](http://www.dit.unitn.it/~pavel/OM/articles/Efthymiou_icde18.pdf), short paper] 🌟
 14. Rule-Based Entity Resolution on Database with Hidden Temporal Information (ICDE 2018) 🌟
 15. Matching Heterogeneous Event Data (ICDE 2018) 🌟
+16. Ontology-based Entity Matching in Attributed Graphs [[PDF](http://www.vldb.org/pvldb/vol12/p1195-ma.pdf), more similar to a graph paper] (VLDB 2019) 🌟
