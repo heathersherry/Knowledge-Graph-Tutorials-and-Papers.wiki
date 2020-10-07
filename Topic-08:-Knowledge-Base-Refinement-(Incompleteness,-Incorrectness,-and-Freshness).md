@@ -5,6 +5,9 @@ __Surveys and Evaluations:__
 4. Efficient Knowledge Graph Accuracy Evaluation [[PDF](https://arxiv.org/pdf/1907.09657.pdf)]  [[techical reprot](https://users.cs.duke.edu/~jygao/KG_eval_vldb_full.pdf)] (VLDB 2019) 🌟
 5. Buckle: Evaluating Fact Checking Algorithms Built on Knowledge Bases [[PDF](http://www.eurecom.fr/fr/publication/5468/download/data-publi-5468.pdf), demo] (VLDB 2019) 🌟
 
+## General Knowledge Base Refinement
+1. Optimizing Knowledge Graphs through Voting-based User Feedback [[Video](https://www.google.com/url?q=https://drive.google.com/open?id%3D18T_LjZIo6Fr3GhPVLFr3NtqOyHASdxAy&sa=D&ust=1587488616452000&usg=AFQjCNFS1PMHv1YoTTadm-1_KDEsuHZywg)][[Slides](https://www.google.com/url?q=https://drive.google.com/open?id%3D1aqOTcSYJON-aONp0PPCoUpz9rNr0lKZb&sa=D&ust=1587488616452000&usg=AFQjCNHJkIFfvJ5mARJ2fHMXfSXwljABTg)][[Paper](https://conferences.computer.org/icde/2020/pdfs/ICDE2020-5acyuqhpJ6L9P042wmjY1p/290300a421/290300a421.pdf)]
+
 ## Knowledge Base Completion
 __General Papers__
 1. Knowledge base completion via search-based question answering (WWW 2014) [[Paper](https://dl.acm.org/citation.cfm?id=2568032)]
@@ -25,8 +28,6 @@ __Survey, Summary and Notes__
 3. Slides of Summary: https://pdfs.semanticscholar.org/8193/1b57a1760a4fc9e8b42065bebcab4cbf164e.pdf
 4. Laying the groundwork for knowledge base population: Nine years of linguistic resources for tac kbp (LREC 2018)
 5. Overview of tac-kbp2014 entity discovery and linking tasks (TAC 2014)
-6. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) 🌟
-7. Knowledge Translation [[Technical Report](https://arxiv.org/pdf/2008.01208.pdf)] (VLDB 2020) 🌟
 
 __Datasets and Benchmarks__
 1. A Dataset for Web-scale Knowledge Base Population [[Slides](https://pdfs.semanticscholar.org/8193/1b57a1760a4fc9e8b42065bebcab4cbf164e.pdf)]
@@ -36,6 +37,9 @@ __Datasets and Benchmarks__
 __Papers__
 1. Entity Disambiguation for Knowledge Base Population (ACL 2010)
 2. Distantly Supervised Web Relation Extraction for Knowledge Base Population [[Paper](http://www.semantic-web-journal.net/system/files/swj885.pdf)]
+3. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) 🌟
+4. Knowledge Translation [[Technical Report](https://arxiv.org/pdf/2008.01208.pdf)] (VLDB 2020) 🌟
+
 
 ## Knowledge Base Error Detection and Enhancement
 1. Knowledge Base Enhancement via Data Facts and Crowdsourcing (ICDE 2018) [[PDF](https://ieeexplore.ieee.org/document/8509324)], more similar to a crowdsourcing work 🌟
