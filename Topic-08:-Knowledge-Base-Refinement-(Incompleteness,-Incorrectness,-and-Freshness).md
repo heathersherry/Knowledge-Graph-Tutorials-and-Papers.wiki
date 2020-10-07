@@ -26,7 +26,7 @@ __Survey, Summary and Notes__
 4. Laying the groundwork for knowledge base population: Nine years of linguistic resources for tac kbp (LREC 2018)
 5. Overview of tac-kbp2014 entity discovery and linking tasks (TAC 2014)
 6. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) 🌟
-7. Knowledge Translation [[Technical Report](https://arxiv.org/pdf/2008.01208.pdf)]
+7. Knowledge Translation [[Technical Report](https://arxiv.org/pdf/2008.01208.pdf)] (VLDB 2020) 🌟
 
 __Datasets and Benchmarks__
 1. A Dataset for Web-scale Knowledge Base Population [[Slides](https://pdfs.semanticscholar.org/8193/1b57a1760a4fc9e8b42065bebcab4cbf164e.pdf)]
