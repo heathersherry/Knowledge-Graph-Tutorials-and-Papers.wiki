@@ -1,7 +1,8 @@
-__Surveys:__
+__Surveys and Evaluations:__
 1. Knowledge Graph Refinement: A Survey of Approaches and Evaluation Methods (Semantic Web 2016)
 2. Revisiting Evaluation of Knowledge Base Completion Models (from https://openreview.net/forum?id=1uufzxsxfL)
 3. An overview of embedding models of entities and relationships for knowledge base completion [[Paper](https://arxiv.org/pdf/1703.08098.pdf)]
+4. Efficient Knowledge Graph Accuracy Evaluation (VLDB 2019) [[PDF](https://arxiv.org/pdf/1907.09657.pdf)]  [[techical reprot](https://users.cs.duke.edu/~jygao/KG_eval_vldb_full.pdf)] 🌟
 
 ## Knowledge Base Completion
 __General Papers__
@@ -13,6 +14,7 @@ __General Papers__
 6. Data-dependent Learning of Symmetric/Antisymmetric Relations for Knowledge Base Completion (AAAI 2018)
 7. HyperKG: Hyperbolic Knowledge Graph Embeddings for Knowledge Base Completion (2019)
 8. Incentive-Based Entity Collection Using Crowdsourcing. (ICDE 2018) [[PDF](http://dbgroup.cs.tsinghua.edu.cn/ligl/papers/icde18-crowdec.pdf)], more similar to a crowdsourcing work 🌟
+9. User Guidance for Efficient Fact Checking (VLDB 2019) [[PDF](https://dl.acm.org/citation.cfm?id=3324031.3341984)] 🌟
 
 ## Knowledge Base Population
 __Survey, Summary and Notes__
@@ -33,6 +35,7 @@ __Papers__
 
 ## Knowledge Base Error Detection and Enhancement
 1. Knowledge Base Enhancement via Data Facts and Crowdsourcing (ICDE 2018) [[PDF](https://ieeexplore.ieee.org/document/8509324)], more similar to a crowdsourcing work 🌟
+2. User Guidance for Efficient Fact Checking (VLDB 2019) [[PDF](https://dl.acm.org/citation.cfm?id=3324031.3341984)] 🌟
 
 
 ## Knowledge Base Freshness
