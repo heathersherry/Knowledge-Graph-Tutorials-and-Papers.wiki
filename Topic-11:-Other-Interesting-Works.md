@@ -22,3 +22,4 @@ __Others__
 14. Tutorial: Data Lake Management: Challenges and Opportunities [[Link](https://rjmillerlab.github.io/data-lake-tutorial-slides/)] (VLDB 2019) 🌟
 15. Spade: A Modular Framework for Analytical Exploration of RDF Graphs [[PDF](http://www.vldb.org/pvldb/vol12/p1926-diao.pdf), demo] (VLDB 2019) 🌟
 16. PivotE: Revealing and Visualizing the Underlying Entity Structures for Exploration [[PDF](http://www.vldb.org/pvldb/vol12/p1966-xueran.pdf), demo] (VLDB 2019) 🌟
+17. Estimating Node Importance in Knowledge Graphs Using Graph Neural Networks [[Paper](https://arxiv.org/pdf/1905.08865.pdf), [Presentation](https://www.kdd.org/kdd2019/accepted-papers/view/estimating-node-importance-in-knowledge-graphs-using-graph-neural-networks)] (KDD 2019) 🌟
