@@ -30,3 +30,5 @@ __Others__
 22. Distribution-Aware Crowdsourced Entity Collection (TKDE 2019) 🌟
 23. Effective and Efficient Relational Community Detection and Search in Large Dynamic Heterogeneous Information Networks (VLDB 2020) 🌟
 24. Obi-Wan: Ontology-Based RDF Integration of Heterogeneous Data (VLDB 2020) 🌟
+25. RDFFrames: Knowledge Graph Access for Machine Learning Tools (demo, VLDB 2020) 🌟
+26. SPHINX: A System for Metapath-based Entity Exploration in Heterogeneous Information Networks (demo, VLDB 2020) 🌟
