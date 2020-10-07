@@ -19,6 +19,7 @@ __General Papers__
 10. A Demonstration of Sya: A Spatial Probabilistic Knowledge Base Construction System (SIGMOD 2018) [[PDF](https://dl.acm.org/citation.cfm?id=3193558), demo]🌟
 11. Subjective Databases [[PDF](https://arxiv.org/pdf/1902.09661.pdf)] (VLDB 2019)🌟
 12. Constructing High Precision Knowledge Bases with Subjective and Factual Attributes [[Paper](https://arxiv.org/pdf/1905.12807.pdf), [Presentation](https://www.kdd.org/kdd2019/accepted-papers/view/constructing-high-precision-knowledge-bases-with-subjective-and-factual-att), applied science track] (KDD 2019)
+13. Sya: Enabling Spatial Awareness inside Probabilistic Knowledge Base Construction [[Video](https://www.google.com/url?q=https://drive.google.com/open?id%3D109w8eQHAsdUKIOUB25F97G9RXe6G42gl&sa=D&ust=1587488616491000&usg=AFQjCNH9PGbgTNOGzO_K1oJfJmbkO1jB-Q)][[Slides](https://www.google.com/url?q=https://drive.google.com/open?id%3D17NrfJSLWtG4KwgNAxSm73OmtqOdYwQzU&sa=D&ust=1587488616492000&usg=AFQjCNHjUCMPovlS-6lfqmL-inlLBYS1pw)][[Paper](https://conferences.computer.org/icde/2020/pdfs/ICDE2020-5acyuqhpJ6L9P042wmjY1p/290300b177/290300b177.pdf)] (ICDE 2020) 🌟
 
 
 __Fact Finding__
