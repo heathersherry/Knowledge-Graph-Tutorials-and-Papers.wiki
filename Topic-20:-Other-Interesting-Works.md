@@ -28,3 +28,5 @@ __Others__
 20. Knowledge Graphs and Enterprise AI: The Promise of an Enabling Technology [[PDF](https://ieeexplore.ieee.org/document/8731350), keynote] (ICDE 2019) 🌟
 21. Collective Keyword Query on a Spatial Knowledge Base (TKDE 2019) 🌟
 22. Distribution-Aware Crowdsourced Entity Collection (TKDE 2019) 🌟
+23. Effective and Efficient Relational Community Detection and Search in Large Dynamic Heterogeneous Information Networks (VLDB 2020) 🌟
+24. Obi-Wan: Ontology-Based RDF Integration of Heterogeneous Data (VLDB 2020) 🌟
