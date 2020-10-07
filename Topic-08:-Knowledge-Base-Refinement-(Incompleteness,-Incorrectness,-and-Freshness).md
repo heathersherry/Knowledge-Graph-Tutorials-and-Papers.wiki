@@ -16,6 +16,7 @@ __General Papers__
 7. HyperKG: Hyperbolic Knowledge Graph Embeddings for Knowledge Base Completion (2019)
 8. Incentive-Based Entity Collection Using Crowdsourcing. (ICDE 2018) [[PDF](http://dbgroup.cs.tsinghua.edu.cn/ligl/papers/icde18-crowdec.pdf)], more similar to a crowdsourcing work 🌟
 9. User Guidance for Efficient Fact Checking (VLDB 2019) [[PDF](https://dl.acm.org/citation.cfm?id=3324031.3341984)] 🌟
+10. Towards the Completion of a Domain-Specific Knowledge Base with Emerging Query Terms [[PDF](https://ieeexplore.ieee.org/abstract/document/8731487)] (ICDE 2019) 🌟 
 
 ## Knowledge Base Population
 __Survey, Summary and Notes__
