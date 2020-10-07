@@ -29,6 +29,7 @@ __Knowledge Fusion, Cleaning and Evaluation__
 > Given a relational table, we study the problem of detecting and repairing erroneous data, as well as marking correct data, using well curated knowledge bases (KBs). We propose detective rules (DRs), a new type of data cleaning rules that can make actionable decisions on relational data, by building connections between a relation and a KB. 
 9. HoloDetect: Few-Shot Learning for Error Detection [[PDF](https://arxiv.org/pdf/1904.02285.pdf)], the same team of the HoloClean (SIGMOD 2019) 🌟
 10. Unsupervised String Transformation Learning for Entity Consolidation [[PDF](https://cs.uwaterloo.ca/~ilyas/papers/DengICDE2019.pdf)] (ICDE 2019) 🌟
+11. Normalization of Duplicate Records from Multiple Sources (TKDE 2019) 🌟
 
 __Datasets__
 1. Fusion Datasets [[Link](http://lunadong.com/fusionDataSets.htm)]
