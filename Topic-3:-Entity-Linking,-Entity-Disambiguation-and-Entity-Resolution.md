@@ -111,3 +111,4 @@ __General Papers__
 14. Rule-Based Entity Resolution on Database with Hidden Temporal Information (ICDE 2018) 🌟
 15. Matching Heterogeneous Event Data (ICDE 2018) 🌟
 16. Ontology-based Entity Matching in Attributed Graphs [[PDF](http://www.vldb.org/pvldb/vol12/p1195-ma.pdf), more similar to a graph paper] (VLDB 2019) 🌟
+17. SystemER: A Human-in-the-loop System for Explainable Entity Resolution [[PDF](http://www.vldb.org/pvldb/vol12/p1794-qian.pdf), demo] (VLDB 2019) 🌟
