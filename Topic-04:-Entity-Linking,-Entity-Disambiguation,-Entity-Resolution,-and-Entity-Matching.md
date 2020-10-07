@@ -115,3 +115,4 @@ __General Papers__
 18. OAG: Toward Linking Large-scale Heterogeneous Entity Graphs [[Paper](http://keg.cs.tsinghua.edu.cn/jietang/publications/KDD19-Zhang-et-al-Open_Academic_Graph.pdf), applied science track] (KDD 2019) 🌟
 19. Entity Matching Meets Data Science: A Progress Report from the Magellan Project [[PDF](http://pages.cs.wisc.edu/~anhai/papers1/magellan-sigmod19.pdf), industrial track] (SIGMOD 2019) 🌟
 20. EXPLAINER: Entity Resolution Explanations [[PDF](http://da.qcri.org/ntang/pubs/hilda2019.pdf), best demo] (ICDE 2019) 🌟
+21. Top-K Entity Resolution with Adaptive Locality-Sensitive Hashing [[Paper](https://ieeexplore.ieee.org/document/8731463), short paper] (ICDE 2019) 🌟
