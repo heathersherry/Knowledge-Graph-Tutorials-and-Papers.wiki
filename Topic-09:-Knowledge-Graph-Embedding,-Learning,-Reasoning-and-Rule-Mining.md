@@ -21,6 +21,7 @@ __General KG Embedding and KG Representation__
 7. Universal Representation Learning of Knowledge Bases by Jointly Embedding Instances and Ontological Concepts [[Paper](http://web.cs.ucla.edu/~yzsun/papers/2019_KDD_JOIE.pdf), [Presentation](https://www.kdd.org/kdd2019/accepted-papers/view/universal-representation-learning-of-knowledge-bases-by-jointly-embedding-i)] (KDD 2019)
 8. NSCaching: Simple and Efficient Negative Sampling for Knowledge Graph Embedding [[PDF](https://arxiv.org/pdf/1812.06410.pdf)] (ICDE 2019) 🌟
 > How to find valuable negative samples efficiently
+9. Entity Integrity, Referential Integrity, and Query Optimization with Embedded Uniqueness Constraints [[Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8731360), short paper] (ICDE 2019) 🌟
 
 __Dynamic Embedding__
 1. Dynamic Word Embeddings [[Paper](https://arxiv.org/pdf/1702.08359.pdf)]
