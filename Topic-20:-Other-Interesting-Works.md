@@ -9,6 +9,7 @@ __KG and Blockchains__
 KG Queries
 1. Semantic Guided and Response Times Bounded Top-k Similarity Search over Knowledge Graphs [[Video](https://www.google.com/url?q=https://drive.google.com/open?id%3D1ejMq8cZrTZT1Nn0D-zaMlW7X7ESkSDro&sa=D&ust=1587488616453000&usg=AFQjCNEeyFqVvX9q4QWy8jc4jHfpdEc2Zw)][[Slides](https://www.google.com/url?q=https://drive.google.com/open?id%3D1JyhtaWEeRvzS6TmIuplZNd5ZId3Larpz&sa=D&ust=1587488616453000&usg=AFQjCNEI5es_-rKQs-eUImsqivdAFNAnvw)][[Paper](https://conferences.computer.org/icde/2020/pdfs/ICDE2020-5acyuqhpJ6L9P042wmjY1p/290300a445/290300a445.pdf)] (ICDE 2020) 🌟
 2. Online Indices for Predictive Top-k Entity and Aggregate Queries on Knowledge Graphs [[Video](https://www.google.com/url?q=https://drive.google.com/open?id%3D12mo2_5abIbU9BDxrI4eSPsZ-SFDRgMAN&sa=D&ust=1587488616485000&usg=AFQjCNHwZw7kP6JJ2nIbDiMT4FvlwebmsA)][[Slides](https://www.google.com/url?q=https://drive.google.com/open?id%3D1Vy15Q81aZg6Kn0AKqcJQ1LraCAb7ZyPy&sa=D&ust=1587488616485000&usg=AFQjCNEqOaDue8W4ZN91-2I2JPLkQTE3jw)][[Paper](https://conferences.computer.org/icde/2020/pdfs/ICDE2020-5acyuqhpJ6L9P042wmjY1p/290300b057/290300b057.pdf)] (ICDE 2020) 🌟
+3. SPARQL Rewriting: Towards Desired Results [[Paper](https://doi.org/10.1145/3318464.3389695)] (SIGMOD 2020) 🌟
 
 __Others__
 1. AIOps + KG [[Link](https://mp.weixin.qq.com/s/50z2fNYBZEsf9C-94L0-QQ)]
@@ -38,3 +39,4 @@ __Others__
 26. SPHINX: A System for Metapath-based Entity Exploration in Heterogeneous Information Networks (demo, VLDB 2020) 🌟
 27. Dataset Discovery in Data Lakes [[Video](https://www.google.com/url?q=https://drive.google.com/open?id%3D1FPdnuXIpPUIc_OSI-AcCvrynT75ipIH3&sa=D&ust=1587488616467000&usg=AFQjCNGEuJGomD9My5r361Gw7-9lqVW0nQ)][[Slides](https://www.google.com/url?q=https://drive.google.com/open?id%3D1I3Hms10PExW0SpIACob4o_1ZpaC3BljN&sa=D&ust=1587488616467000&usg=AFQjCNFxmt95VjGwYgX0EFKr1Krx1KSgMg)][[Paper](https://conferences.computer.org/icde/2020/pdfs/ICDE2020-5acyuqhpJ6L9P042wmjY1p/290300a709/290300a709.pdf)] (ICDE 2020) 🌟
 28. SLIM: Scalable Linkage of Mobility Data [[Paper](https://doi.org/10.1145/3318464.3389761)] (SIGMOD 2020) 🌟
+29. Creating Embeddings of Heterogeneous Relational Datasets for Data Integration Tasks [[Paper](https://doi.org/10.1145/3318464.3389742)] (SIGMOD 2020) 🌟
