@@ -27,3 +27,4 @@ __Others__
 19. Automatically Generating Interesting Facts from Wikipedia Tables [[PDF](https://dl.acm.org/citation.cfm?id=3314043), industrial track] (SIGMOD 2019) 🌟
 20. Knowledge Graphs and Enterprise AI: The Promise of an Enabling Technology [[PDF](https://ieeexplore.ieee.org/document/8731350), keynote] (ICDE 2019) 🌟
 21. Collective Keyword Query on a Spatial Knowledge Base (TKDE 2019) 🌟
+22. Distribution-Aware Crowdsourced Entity Collection (TKDE 2019) 🌟
