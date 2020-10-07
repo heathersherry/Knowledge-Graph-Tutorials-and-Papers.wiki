@@ -17,4 +17,4 @@ __Others__
 9. LUSTRE: An Interactive System for Entity Structured Representation and Variant Generation (ICDE 2018) [[PDF](https://nikibhutani.github.io/pdfs/lustre_demo.pdf), demo] 🌟
 10. TableView: A Visual Interface for Generating Preview Tables of Entity Graphs (ICDE 2018) [[PDF](http://ranger.uta.edu/~cli/pubs/2018/tableview-icde18demo-hasani.pdf), demo] 🌟
 11. Mining Summaries for Knowledge Graph Search (TKDE 2018) [[PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8300649), [ICDM2016 version](http://lunadong.com/publication/summaryMining_icdm.pdf)] 🌟
-12. 
+12. Embedded Functional Dependencies and Data-completeness Tailored Database Design [[PDF](http://www.vldb.org/pvldb/vol12/p1458-wei.pdf)] (VLDB 2019) 🌟
