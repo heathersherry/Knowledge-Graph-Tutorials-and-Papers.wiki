@@ -118,3 +118,4 @@ __General Papers__
 20. EXPLAINER: Entity Resolution Explanations [[PDF](http://da.qcri.org/ntang/pubs/hilda2019.pdf), best demo] (ICDE 2019) 🌟
 21. Top-K Entity Resolution with Adaptive Locality-Sensitive Hashing [[Paper](https://ieeexplore.ieee.org/document/8731463), short paper] (ICDE 2019) 🌟
 22. Schema-Agnostic Progressive Entity Resolution (TKDE 2019) 🌟
+23. Knowledge Translation [[Technical Report](https://arxiv.org/pdf/2008.01208.pdf)] (VLDB 2020) 🌟
