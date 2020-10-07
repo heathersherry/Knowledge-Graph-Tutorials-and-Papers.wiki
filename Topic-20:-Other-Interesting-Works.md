@@ -36,3 +36,4 @@ __Others__
 24. Obi-Wan: Ontology-Based RDF Integration of Heterogeneous Data (VLDB 2020) 🌟
 25. RDFFrames: Knowledge Graph Access for Machine Learning Tools (demo, VLDB 2020) 🌟
 26. SPHINX: A System for Metapath-based Entity Exploration in Heterogeneous Information Networks (demo, VLDB 2020) 🌟
+27. Dataset Discovery in Data Lakes [[Video](https://www.google.com/url?q=https://drive.google.com/open?id%3D1FPdnuXIpPUIc_OSI-AcCvrynT75ipIH3&sa=D&ust=1587488616467000&usg=AFQjCNGEuJGomD9My5r361Gw7-9lqVW0nQ)][[Slides](https://www.google.com/url?q=https://drive.google.com/open?id%3D1I3Hms10PExW0SpIACob4o_1ZpaC3BljN&sa=D&ust=1587488616467000&usg=AFQjCNFxmt95VjGwYgX0EFKr1Krx1KSgMg)][[Paper](https://conferences.computer.org/icde/2020/pdfs/ICDE2020-5acyuqhpJ6L9P042wmjY1p/290300a709/290300a709.pdf)] (ICDE 2020) 🌟
