@@ -30,6 +30,7 @@ __Knowledge Fusion, Cleaning and Evaluation__
 9. HoloDetect: Few-Shot Learning for Error Detection [[PDF](https://arxiv.org/pdf/1904.02285.pdf)], the same team of the HoloClean (SIGMOD 2019) 🌟
 10. Unsupervised String Transformation Learning for Entity Consolidation [[PDF](https://cs.uwaterloo.ca/~ilyas/papers/DengICDE2019.pdf)] (ICDE 2019) 🌟
 11. Normalization of Duplicate Records from Multiple Sources (TKDE 2019) 🌟
+12. Selecting Data to Clean for Fact Checking: Minimizing Uncertainty vs. Maximizing Surprise (VLDB 2020) 🌟
 
 __Datasets__
 1. Fusion Datasets [[Link](http://lunadong.com/fusionDataSets.htm)]
