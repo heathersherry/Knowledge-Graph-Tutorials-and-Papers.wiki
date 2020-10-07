@@ -8,7 +8,7 @@ __Summary__
 1. Papers, Surveys, and Datasets on Knowledge Graph Embedding (KGE) [[GitHub](https://github.com/xinguoxia/KGE)]
 2. Knowledge Graph Reasoning: Recent Advances (Slides) [[Link](https://sites.cs.ucsb.edu/~william/papers/Part3_KB_Reasoning.pdf)]
 
-__General KG Embedding__
+__General KG Embedding and KG Representation__
 1. DeepWalk: Online Learning of Social Representations (DeepWalk, KDD 2014) [Code] (https://github.com/phanein/deepwalk Slides: https://www.slideshare.net/bperz/14-kdddeep-walk-2)
 > * Use a sentence embedding model
 2. EventKG: A Multilingual Event-Centric Temporal Knowledge Graph
@@ -17,6 +17,8 @@ __General KG Embedding__
 3. Multilingual Knowledge Graph Embedding for Cross-lingual Knowledge Alignment. [[Slides](http://yellowstone.cs.ucla.edu/~muhao/slides/mtranse_slides_short.pdf)]
 4. SimplE Embedding for Link Prediction in Knowledge Graphs
 5. STransE: a novel embedding model of entities and relationships in knowledge bases (NAACL 2016)
+6. The Role of “Condition”: A Novel Scientific Knowledge Graph Representation and Construction Model [[Paper](https://dl.acm.org/citation.cfm?id=3292500.3330942), [Presentation](https://www.kdd.org/kdd2019/accepted-papers/view/the-role-of-condition-a-novel-scientific-knowledge-graph-representation-and)] (KDD 2019)
+7. Universal Representation Learning of Knowledge Bases by Jointly Embedding Instances and Ontological Concepts[[Paper](http://web.cs.ucla.edu/~yzsun/papers/2019_KDD_JOIE.pdf), [Presentation](https://www.kdd.org/kdd2019/accepted-papers/view/universal-representation-learning-of-knowledge-bases-by-jointly-embedding-i)] (KDD 2019)
 
 __Dynamic Embedding__
 1. Dynamic Word Embeddings [[Paper](https://arxiv.org/pdf/1702.08359.pdf)]
