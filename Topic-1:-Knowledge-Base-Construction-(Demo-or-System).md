@@ -17,6 +17,7 @@ __General Papers__
 8. Fonduer: Knowledge Base Construction from Richly Formatted Data (SIGMOD 2018) [[PDF](https://arxiv.org/pdf/1703.05028.pdf)]🌟
 9. Subjective Knowledge Base Construction Powered By Crowdsourcing and Knowledge Base (SIGMOD 2018) [[PDF](https://dl.acm.org/citation.cfm?doid=3183713.3183732)] 🌟
 10. A Demonstration of Sya: A Spatial Probabilistic Knowledge Base Construction System (SIGMOD 2018) [[PDF](https://dl.acm.org/citation.cfm?id=3193558), demo]🌟
+11. Subjective Databases [[PDF](https://arxiv.org/pdf/1902.09661.pdf)] (VLDB 2019)🌟
 
 
 __Fact Finding__
