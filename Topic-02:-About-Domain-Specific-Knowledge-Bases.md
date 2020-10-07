@@ -3,7 +3,7 @@ __Product KBs__
 2. GoodsKG - a Product Knowledge Graph Project [[GitHub](https://github.com/liuhuanyong/ProductKnowledgeGraph)]
 3. AliCoCo (SIGMOD 2020 Industry Track) [[Paper](https://arxiv.org/pdf/2003.13230.pdf)] [[Github](https://github.com/alicogintel/AliCoCo)]🌟
 4. Product Knowledge Graph Embedding for E-commerce (WSDM 2020) [[Paper](https://arxiv.org/pdf/1911.12481.pdf)]🌟
-
+5. Towards Knowledge-Based Personalized Product Description Generation in E-commerce [[Paper](https://arxiv.org/pdf/1903.12457.pdf), applied science track] (KDD 2019) 🌟
 
 __Product Data Set__
 1.  Web Data Commons - Gold Standard for Product Matching and Product Feature Extraction [[Link](http://webdatacommons.org/productcorpus/)]
