@@ -13,3 +13,4 @@ https://blog.csdn.net/hqc888688/article/details/73559365)
 > * Fix the problem of distant supervised relation extraction
 > * Employs CNN to embed the semantics of sentences, then builds sentence-level attention over multi- ple instances, which is expected to dynamically reduce the weights of those noisy instances (major contribution). Notes in group meeting.
 5. Multi-instance Multi-label Learning for Relation Extraction (EMMLP-CoNLL 2012)[[Paper](https://www.aclweb.org/anthology/D12-1042)]
+6. Snuba: Automating Weak Supervision to Label Training Data (VLDB 2019) 🌟
