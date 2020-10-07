@@ -45,6 +45,7 @@ __Relax the Global Coherence Assumption__
 2. Joint Learning of Local and Global Features for Entity Linking via Neural Networks (COLING 2016), CNN+RNN
 3. Learning Dynamic Context Augmentation for Global Entity Linking (2019), reinforcement learning
 4. Pair-Linking for Collective Entity Disambiguation: Two Could Be Better Than All (TKDE 2018) 🌟
+5. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) 🌟
 
 __Joint NER and EL__
 
