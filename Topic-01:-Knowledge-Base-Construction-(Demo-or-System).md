@@ -22,7 +22,7 @@ __General Papers__
 13. Sya: Enabling Spatial Awareness inside Probabilistic Knowledge Base Construction [[Video](https://www.google.com/url?q=https://drive.google.com/open?id%3D109w8eQHAsdUKIOUB25F97G9RXe6G42gl&sa=D&ust=1587488616491000&usg=AFQjCNH9PGbgTNOGzO_K1oJfJmbkO1jB-Q)][[Slides](https://www.google.com/url?q=https://drive.google.com/open?id%3D17NrfJSLWtG4KwgNAxSm73OmtqOdYwQzU&sa=D&ust=1587488616492000&usg=AFQjCNHjUCMPovlS-6lfqmL-inlLBYS1pw)][[Paper](https://conferences.computer.org/icde/2020/pdfs/ICDE2020-5acyuqhpJ6L9P042wmjY1p/290300b177/290300b177.pdf)] (ICDE 2020) 🌟
 14. An Ontology-Based Conversation System for Knowledge Bases [[Paper](https://doi.org/10.1145/3318464.3386139)] (SIGMOD industry track 2020) 🌟
 15. GIANT: Scalable Creation of a Web-scale Ontology [[Paper](https://doi.org/10.1145/3318464.3386145)] (SIGMOD industry track 2020) 🌟
-
+16. CoRel: Seed-Guided Topical Taxonomy Construction by Concept Learning and Relation Transferring (KDD 2020)
 
 __Fact Finding__
 1. Maverick: A System for Discovering Exceptional Facts from Knowledge Graphs (VLDB 2018)[[PDF](http://www.vldb.org/pvldb/vol11/p1934-zhang.pdf), demo] 🌟
