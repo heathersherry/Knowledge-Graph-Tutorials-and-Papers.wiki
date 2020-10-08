@@ -41,10 +41,13 @@ __Global Coherence__
 
 
 __Relax the Global Coherence Assumption__
-1. Joint entity linking with deep reinforcement learning (WWW 2019), reinforcement learning
-2. Learning Dynamic Context Augmentation for Global Entity Linking (DCA, ACL 2019) [[Paper]](https://www.aclweb.org/anthology/D19-1026.pdf), reinforcement learning
-3. Global Entity Disambiguation with Pretrained Contextualized Embeddings of Words and Entities (2020) [[Paper]](https://www.researchgate.net/profile/Ikuya_Yamada/publication/340461536_Global_Entity_Disambiguation_with_Pretrained_Contextualized_Embeddings_of_Words_and_Entities/links/5e8b538fa6fdcca789fbc854/Global-Entity-Disambiguation-with-Pretrained-Contextualized-Embeddings-of-Words-and-Entities.pdf), BERT+MLM
-> The above three work address ED as a sequential decision task that disambiguates mentions one by one, and uses words and already disambiguated entities to disambiguate new mentions.
+1. Joint entity linking with deep reinforcement learning (WWW 2019) [[Paper](https://arxiv.org/pdf/1902.00330.pdf)]
+> Reinforcement learning, apply LSTM to be able to maintain long term memory for previous decisions.
+2. Learning Dynamic Context Augmentation for Global Entity Linking (DCA, ACL 2019) [[Paper]](https://www.aclweb.org/anthology/D19-1026.pdf)
+> Reinforcement learning, previous decisions are collected as dynamic context to improve the following predictions.
+3. Global Entity Disambiguation with Pretrained Contextualized Embeddings of Words and Entities (2020) [[Paper]](https://www.researchgate.net/profile/Ikuya_Yamada/publication/340461536_Global_Entity_Disambiguation_with_Pretrained_Contextualized_Embeddings_of_Words_and_Entities/links/5e8b538fa6fdcca789fbc854/Global-Entity-Disambiguation-with-Pretrained-Contextualized-Embeddings-of-Words-and-Entities.pdf)
+> * BERT+MLM.
+> * Note: Paper 1,2,3 address ED as a sequential decision task that disambiguates mentions one by one, and uses words and already disambiguated entities to disambiguate new mentions.
 4. Joint Learning of Local and Global Features for Entity Linking via Neural Networks (COLING 2016), CNN+RNN
 5. Pair-Linking for Collective Entity Disambiguation: Two Could Be Better Than All (TKDE 2018) 🌟
 6. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) 🌟
