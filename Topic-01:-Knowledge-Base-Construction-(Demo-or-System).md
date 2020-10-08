@@ -31,6 +31,7 @@ __Fact Finding__
 
 __Personalized KG__
 1. Personalized Knowledge Graph Summarization: From the Cloud to Your Pocket [[PDF](https://web.eecs.umich.edu/~dkoutra/papers/19_ICDM_GLIMPSE-CR.pdf)] (ICDM 2019 best paper) 🌟
+> Knapsack, submodula objective function,  (1 − {1}{e})-approximation algorithm
 
 __Webpages__
 1. Conceptualizing the Knowledge Graph Construction Pipeline [[Web](https://towardsdatascience.com/conceptualizing-the-knowledge-graph-construction-pipeline-33edb25ab831)]
