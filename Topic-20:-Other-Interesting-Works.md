@@ -3,6 +3,7 @@ __Data Integration and Knowledge Integration__
 2. Non-binary evaluation measures for big data integration (VLDBJ 2018) 🌟
 3. Meta-Mappings for Schema Mapping Reuse [[PDF](http://www.eurecom.fr/~papotti/files/MappingReuse.pdf)] (VLDB 2019) 🌟
 4. Representing Temporal Attributes for Schema Matching (KDD 2020) 🌟
+5. Bayesian Networks for Data Integration in the Absence of Foreign Keys (TKDE 2020) 🌟
 
 __KG and Blockchains__
 1. BlockChain + KG [[Link](https://mp.weixin.qq.com/s/8arlkjwqUGNfxQKkwbf28g)]
