@@ -2,6 +2,7 @@ __Data Integration and Knowledge Integration__
 1. GeoFlux: Hands-Off Data Integration Leveraging Join Key Knowledge (SIGMOD 2018) [[PDF](http://delivery.acm.org/10.1145/3200000/3193546/p1797-song.pdf?ip=175.159.124.31&id=3193546&acc=ACTIVE%20SERVICE&key=CDD1E79C27AC4E65%2EFC30B8D6EF32B758%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1568296332_96277abaf9c660334cd08dcd854abfc1), demo] 🌟
 2. Non-binary evaluation measures for big data integration (VLDBJ 2018) 🌟
 3. Meta-Mappings for Schema Mapping Reuse [[PDF](http://www.eurecom.fr/~papotti/files/MappingReuse.pdf)] (VLDB 2019) 🌟
+4. Representing Temporal Attributes for Schema Matching (KDD 2020) 🌟
 
 __KG and Blockchains__
 1. BlockChain + KG [[Link](https://mp.weixin.qq.com/s/8arlkjwqUGNfxQKkwbf28g)]
