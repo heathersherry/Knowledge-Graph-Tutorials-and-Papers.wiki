@@ -1,10 +1,11 @@
-__Surveys__
+__Surveys and Analysis__
 1. Entity Linking with a Knowledge Base: Issues, Techniques, and Solutions (TKDE 2014) 🌟
 2. Neural Entity Linking: A Survey of Models based on Deep Learning (2020) [[Paper](https://arxiv.org/pdf/2006.00575.pdf)]
 > * a survey of state-of-the-art neural entity linking models
 > * a survey of entity embedding techniques;
 > * a discussion of recent domain-independent (zero-shot) and cross-lingual EL approaches;
 > * a survey of EL applications to modeling word representations.
+3. Error analysis of the well known DeepED model [[Link](https://github.com/dalab/deep-ed)]
 
 ## Entity Linking and Entity Disambiguation
 __General Papers__
@@ -55,9 +56,14 @@ __Relax the Global Coherence Assumption__
 Some related works:
 1. Evaluating the Impact of Knowledge Graph Context on Entity Disambiguation Models (CIKM 2020, short) [[Paper]](https://arxiv.org/pdf/2008.05190.pdf)
 > Employ SPASQL to fetch triples of target entities and incorporate the triples as kg context in pre-trained ED models. DCA is used as baselines on the AIDA-CONLL dataset.
+
+EL with types
+![](figures/EL_with_types.png)
 2. Improving Entity Linking through Semantic Reinforced Entity Embeddings (ACL 2020) [[Paper]](https://www.aclweb.org/anthology/2020.acl-main.612.pdf) [[Data and Code]](https://github.com/fhou80/EntEmb/) [[Details]](https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers/issues/1)
 > * Fine-grained semantic types of entities can let the linking models learn contextual commonality about semantic relatedness.
 > * fine-grained semantic words appear frequently as apposition (e.g., _Defense contractor_ Raytheon), coreference (e.g., the _company_) or anonymous mentions (e.g., _American defense firms_). These fine-grained types of entities can help capture local contexts and relations of entities.
+3. Improving Entity Linking by Modeling Latent Entity Type Information (AAAI 2020) [[Paper](cuiqingcai.com/977.html)]
+
 
 __Joint NER and EL__
 
