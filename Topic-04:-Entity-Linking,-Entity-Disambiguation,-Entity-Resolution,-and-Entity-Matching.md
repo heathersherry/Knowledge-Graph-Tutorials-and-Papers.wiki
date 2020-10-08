@@ -124,3 +124,4 @@ __General Papers__
 26. A Comprehensive Benchmark Framework for Active Learning Methods in Entity Matching [[Paper](https://doi.org/10.1145/3318464.3380597)] (SIGMOD 2020) 🌟
 27. ZeroER: Entity Resolution using Zero Labeled Examples [[Paper](https://doi.org/10.1145/3318464.3389743)] (SIGMOD 2020) 🌟
 28. Towards Interpretable and Learnable Risk Analysis for Entity Resolution [[Paper](https://doi.org/10.1145/3318464.3380572)] (SIGMOD 2020) 🌟
+29. Entity Matching in the Wild: a Consistent and Versatile Framework to Unify Data in Industrial Applications [[Paper](https://doi.org/10.1145/3318464.3386143)] (SIGMOD 2020, industry track) 🌟
