@@ -5,7 +5,6 @@ __Surveys__
 > * a survey of entity embedding techniques;
 > * a discussion of recent domain-independent (zero-shot) and cross-lingual EL approaches;
 > * a survey of EL applications to modeling word representations.
-3. Named Entity extraction for Knowledge Graphs: A Literature Overview (IEEE Access 2019)
 
 ## Entity Linking and Entity Disambiguation
 __General Papers__
@@ -126,3 +125,5 @@ __General Papers__
 28. Towards Interpretable and Learnable Risk Analysis for Entity Resolution [[Paper](https://doi.org/10.1145/3318464.3380572)] (SIGMOD 2020) 🌟
 29. Entity Matching in the Wild: a Consistent and Versatile Framework to Unify Data in Industrial Applications [[Paper](https://doi.org/10.1145/3318464.3386143)] (SIGMOD 2020, industry track) 🌟
 30. REA: Robust Cross-lingual Entity Alignment Between Knowledge Graphs (KDD 2020)
+31. r-HUMO: A Risk-Aware Human-Machine Cooperation Framework for Entity Resolution with Quality Guarantees (TKDE 2020) 🌟
+32. Efficient Entity Resolution on Heterogeneous Records (TKDE 2020) 🌟
