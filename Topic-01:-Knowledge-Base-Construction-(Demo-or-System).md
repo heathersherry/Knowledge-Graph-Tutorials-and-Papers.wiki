@@ -29,6 +29,8 @@ __Fact Finding__
 2. Maverick: Discovering Exceptional Facts from Knowledge Graphs (VLDB 2018) [[PDF](http://ranger.uta.edu/~cli/pubs/2018/maverick-sigmod18-zhang.pdf)]🌟
 3. Subjective Knowledge Base Construction Powered By Crowdsourcing and Knowledge Base (SIGMOD 2018) [[PDF](https://dl.acm.org/citation.cfm?doid=3183713.3183732)] 🌟
 
+__Personalized KG__
+1. Personalized Knowledge Graph Summarization: From the Cloud to Your Pocket [[PDF](https://web.eecs.umich.edu/~dkoutra/papers/19_ICDM_GLIMPSE-CR.pdf)] (ICDM 2019 best paper) 🌟
 
 __Webpages__
 1. Conceptualizing the Knowledge Graph Construction Pipeline [[Web](https://towardsdatascience.com/conceptualizing-the-knowledge-graph-construction-pipeline-33edb25ab831)]
