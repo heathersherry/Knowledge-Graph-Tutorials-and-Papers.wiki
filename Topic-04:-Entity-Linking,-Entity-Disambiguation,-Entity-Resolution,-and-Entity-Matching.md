@@ -42,9 +42,13 @@ __Global Coherence__
 __Relax the Global Coherence Assumption__
 1. Joint entity linking with deep reinforcement learning (WWW 2019), reinforcement learning
 2. Joint Learning of Local and Global Features for Entity Linking via Neural Networks (COLING 2016), CNN+RNN
-3. Learning Dynamic Context Augmentation for Global Entity Linking (2019), reinforcement learning
+3. Learning Dynamic Context Augmentation for Global Entity Linking (DCA, ACL 2019) [[Paper]](https://www.aclweb.org/anthology/D19-1026.pdf), reinforcement learning
 4. Pair-Linking for Collective Entity Disambiguation: Two Could Be Better Than All (TKDE 2018) 🌟
 5. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) 🌟
+
+Notes:
+1. Evaluating the Impact of Knowledge Graph Context on Entity Disambiguation Models (CIKM 2020, short) [[Paper]](https://arxiv.org/pdf/2008.05190.pdf)
+> Employ SPASQL DCA is used as baselines on the AIDA-CONLL dataset
 
 __Joint NER and EL__
 
