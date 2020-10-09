@@ -48,13 +48,20 @@ __Relax the Global Coherence Assumption__
 3. Global Entity Disambiguation with Pretrained Contextualized Embeddings of Words and Entities (2020) [[Paper]](https://www.researchgate.net/profile/Ikuya_Yamada/publication/340461536_Global_Entity_Disambiguation_with_Pretrained_Contextualized_Embeddings_of_Words_and_Entities/links/5e8b538fa6fdcca789fbc854/Global-Entity-Disambiguation-with-Pretrained-Contextualized-Embeddings-of-Words-and-Entities.pdf)
 > * BERT+MLM.
 > * Note: Paper 1,2,3 address ED as a sequential decision task that disambiguates mentions one by one, and uses words and already disambiguated entities to disambiguate new mentions.
-4. Joint Learning of Local and Global Features for Entity Linking via Neural Networks (COLING 2016), CNN+RNN
-5. Pair-Linking for Collective Entity Disambiguation: Two Could Be Better Than All (TKDE 2018) 🌟
-6. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) 🌟
+4. Joint Learning of Local and Global Features for Entity Linking via Neural Networks (COLING 2016), [[Paper](https://www.aclweb.org/anthology/C16-1218.pdf)], CNN+RNN
+> * Global-RNN utilizes convolutional neural networks to induce the representations for local contexts and takes advantage of recurrent neural networks to adaptively compress variable length sequences of predictions for global constraints.
+5. Dynamic Graph Convolutional Networks for Entity Linking (WWW 2020) [[Paper](https://dl.acm.org/doi/pdf/10.1145/3366423.3380192)]
+> * Resorts to GNN to automatically decide the relevant linked nodes and then generate the global feature vector for every node.
+> * Then a score function is proposed to directly utilize the feature to compute the ranking score and do not need other additional inference steps
+6. Pair-Linking for Collective Entity Disambiguation: Two Could Be Better Than All (TKDE 2018) 🌟
+7. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) 🌟
 
 Some related works:
 1. Evaluating the Impact of Knowledge Graph Context on Entity Disambiguation Models (CIKM 2020, short) [[Paper]](https://arxiv.org/pdf/2008.05190.pdf)
 > Employ SPASQL to fetch triples of target entities and incorporate the triples as kg context in pre-trained ED models. DCA is used as baselines on the AIDA-CONLL dataset.
+2. Attention-based Deep Reinforcement Learning Model for Pair-Wise Interaction Recommendation (ICISCE 2019)
+> Claim that the one-pass sequential decision should consider both positive feedback and negative feedback.
+
 
 __Entity Linking with Type Info__
 
@@ -73,6 +80,8 @@ __Entity Linking with Type Info__
 > * Paper 3,4,5 integrate type information into the entity linking task by jointly NER+EL, which captures the mutual dependency between them using structured CRF. These methods mainly differ in the design of hand-engineered features.
 6.  Joint learning of named entity recognition and entity linking. (ACL: Student Research Workshop, 2019)
 > * Multi-task learning using learned features by extending Stack-LSTM.
+> * Paper 3,4,5,6 rely on extensive annotation of the type of mentions
+
 
 __Joint NER and EL__
 
