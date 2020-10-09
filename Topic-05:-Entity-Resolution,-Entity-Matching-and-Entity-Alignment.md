@@ -1,0 +1,33 @@
+__General Papers__
+1. ZeroER: Entity Resolution using Zero Labeled Examples (SIGMOD 2020)🌟
+2. A Comprehensive Benchmark Framework for Active Learning Methods in Entity Matching (SIGMOD 2020)🌟
+3. Synthesizing Entity Matching Rules by Examples (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p189-singh.pdf)]🌟
+4. Distributed Representations of Tuples for Entity Resolution (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p1454-ebraheem.pdf)]🌟
+5. A Demonstration of PERC: Probabilistic Entity Resolution With Crowd Errors (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p1922-ke.pdf), demo]🌟
+6. The return of JedAI: End-to-End Entity Resolution for Structured and Semi-Structured Data (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p1950-papadakis.pdf), demo] 🌟
+7. CloudMatcher: A Hands-Off Cloud/Crowd Service for Entity Matching (VLDB 2018) [[PDF](http://www.vldb.org/pvldb/vol11/p2042-govind.pdf), demo]🌟
+8. Robust Entity Resolution using Random Graphs (SIGMOD 2018) [[PDF](https://dl.acm.org/citation.cfm?id=3183755)] 🌟
+9. Deep Learning for Entity Matching: A Design Space Exploration (SIGMOD 2018) [[PDF](http://pages.cs.wisc.edu/~anhai/papers1/deepmatcher-sigmod18.pdf)] 🌟
+10. Schema-Agnostic Progressive Entity Resolution (ICDE 2018) [[PDF](http://www.dit.unitn.it/~pavel/OM/articles/Simonini_icde18.pdf)] 🌟
+11. A Graph-Theoretic Fusion Framework for Unsupervised Entity Resolution (ICDE 2018) [[PDF](http://staff.ustc.edu.cn/~hexn/papers/icde18-entity-resolution.pdf)] 🌟
+12. Enabling Quality Control for Entity Resolution: A Human and Machine Cooperation Framework (ICDE 2018) [[PDF](https://arxiv.org/pdf/1710.00204.pdf)] 🌟
+13. Simplifying Entity Resolution on Web Data with Schema-Agnostic, Non-Iterative Matching (ICDE 2018) [[PDF](http://www.dit.unitn.it/~pavel/OM/articles/Efthymiou_icde18.pdf), short paper] 🌟
+14. Rule-Based Entity Resolution on Database with Hidden Temporal Information (ICDE 2018) 🌟
+15. Matching Heterogeneous Event Data (ICDE 2018) 🌟
+16. Ontology-based Entity Matching in Attributed Graphs [[PDF](http://www.vldb.org/pvldb/vol12/p1195-ma.pdf), more similar to a graph paper] (VLDB 2019) 🌟
+17. SystemER: A Human-in-the-loop System for Explainable Entity Resolution [[PDF](http://www.vldb.org/pvldb/vol12/p1794-qian.pdf), demo] (VLDB 2019) 🌟
+18. OAG: Toward Linking Large-scale Heterogeneous Entity Graphs [[Paper](http://keg.cs.tsinghua.edu.cn/jietang/publications/KDD19-Zhang-et-al-Open_Academic_Graph.pdf), applied science track] (KDD 2019) 🌟
+19. Entity Matching Meets Data Science: A Progress Report from the Magellan Project [[PDF](http://pages.cs.wisc.edu/~anhai/papers1/magellan-sigmod19.pdf), industrial track] (SIGMOD 2019) 🌟
+20. EXPLAINER: Entity Resolution Explanations [[PDF](http://da.qcri.org/ntang/pubs/hilda2019.pdf), best demo] (ICDE 2019) 🌟
+21. Top-K Entity Resolution with Adaptive Locality-Sensitive Hashing [[Paper](https://ieeexplore.ieee.org/document/8731463), short paper] (ICDE 2019) 🌟
+22. Schema-Agnostic Progressive Entity Resolution (TKDE 2019) 🌟
+23. Knowledge Translation [[Technical Report](https://arxiv.org/pdf/2008.01208.pdf)] (VLDB 2020) 🌟
+24. A Benchmarking Study of Embedding-based Entity Alignment for Knowledge Graphs (VLDB 2020) 🌟
+25. Crowdsourced Collective Entity Resolution with Relational Match Propagation [[Video](https://www.google.com/url?q=https://drive.google.com/open?id%3D1hoQjzDt91Cliyfeds0znodJi9qut2T5T&sa=D&ust=1587488616438000&usg=AFQjCNGUwKR9_tol6E8T_Bqsom4L4cqd3g)][[Slides](https://www.google.com/url?q=https://drive.google.com/open?id%3D1OJdgNJHFq30LUyfcVI69Bea3wkpKnbcm&sa=D&ust=1587488616438000&usg=AFQjCNHjiZE4zZ71q08MuDrUAcoetNNN0g)][[Paper](https://conferences.computer.org/icde/2020/pdfs/ICDE2020-5acyuqhpJ6L9P042wmjY1p/290300a037/290300a037.pdf)] (ICDE 2020) 🌟
+26. A Comprehensive Benchmark Framework for Active Learning Methods in Entity Matching [[Paper](https://doi.org/10.1145/3318464.3380597)] (SIGMOD 2020) 🌟
+27. ZeroER: Entity Resolution using Zero Labeled Examples [[Paper](https://doi.org/10.1145/3318464.3389743)] (SIGMOD 2020) 🌟
+28. Towards Interpretable and Learnable Risk Analysis for Entity Resolution [[Paper](https://doi.org/10.1145/3318464.3380572)] (SIGMOD 2020) 🌟
+29. Entity Matching in the Wild: a Consistent and Versatile Framework to Unify Data in Industrial Applications [[Paper](https://doi.org/10.1145/3318464.3386143)] (SIGMOD 2020, industry track) 🌟
+30. REA: Robust Cross-lingual Entity Alignment Between Knowledge Graphs (KDD 2020)
+31. r-HUMO: A Risk-Aware Human-Machine Cooperation Framework for Entity Resolution with Quality Guarantees (TKDE 2020) 🌟
+32. Efficient Entity Resolution on Heterogeneous Records (TKDE 2020) 🌟
