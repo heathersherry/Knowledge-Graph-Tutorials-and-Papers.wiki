@@ -58,13 +58,22 @@ Some related works:
 > Employ SPASQL to fetch triples of target entities and incorporate the triples as kg context in pre-trained ED models. DCA is used as baselines on the AIDA-CONLL dataset.
 
 __Entity Linking with Type Info__
+
 <img src="https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers/blob/master/figures/EL_with_type.png" width="400"/>
 
 1. Improving Entity Linking through Semantic Reinforced Entity Embeddings (ACL 2020) [[Paper]](https://www.aclweb.org/anthology/2020.acl-main.612.pdf) [[Data and Code]](https://github.com/fhou80/EntEmb/) [[Details]](https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers/issues/1)
 > * Fine-grained semantic types of entities can let the linking models learn contextual commonality about semantic relatedness.
 > * fine-grained semantic words appear frequently as apposition (e.g., _Defense contractor_ Raytheon), coreference (e.g., the _company_) or anonymous mentions (e.g., _American defense firms_). These fine-grained types of entities can help capture local contexts and relations of entities.
 2. Improving Entity Linking by Modeling Latent Entity Type Information (AAAI 2020) [[Paper](cuiqingcai.com/977.html)]
-> * Conduct error analysis of the well known DeepED1 model (Ganea and Hofmann 2017) on the development set of AIDA-CoNLL (Hoffart et al. 2011), and found that more than half of their error cases fall into the category of type errors where the predicted entity’s type is different from the golden entity’s type.
+> * Conduct error analysis of the well known DeepED1 model (Ganea and Hofmann 2017) on the development set of AIDA-CoNLL, and found that more than half of their error cases fall into the category of type errors where the predicted entity’s type is different from the golden entity’s type.
+> * Inject latent entity type information into the entity embeddings by modeling the immediate context surrounding the mention.
+> * Apply pre-trained BERT to represent the entity context.
+3. A joint model for entity analysis: Coreference, typing, and linking (TACL 2014)
+4. Joint entity recognition and disambiguation (EMNLP 2015)
+5. J-nerd: joint named entity recognition and disambiguation with rich linguistic features (TACL 2016)
+> * Paper 3,4,5 integrate type information into the entity linking task by jointly NER+EL, which captures the mutual dependency between them using structured CRF. These methods mainly differ in the design of hand-engineered features.
+6.  Joint learning of named entity recognition and entity linking. (ACL: Student Research Workshop, 2019)
+> * Multi-task learning using learned features by extending Stack-LSTM.
 
 __Joint NER and EL__
 
