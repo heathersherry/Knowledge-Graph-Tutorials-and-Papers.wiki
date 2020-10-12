@@ -82,6 +82,13 @@ __Entity Linking with Type Info__
 > * Multi-task learning using learned features by extending Stack-LSTM.
 > * Paper 3,4,5,6 rely on extensive annotation of the type of mentions
 
+__Meta EL__
+Note: how to combine the outputs of multiple EL tools for providing a unified set of entity annotations?
+1. Better Together - An Ensemble Learner for Combining the Results of Ready-made Entity Linking Systems (SAC 2020) [[Paper](https://dl.acm.org/doi/pdf/10.1145/3341105.3373883)]
+2. A Novel Ensemble Method for Named Entity Recognition and Disambiguation Based on Neural Network (ISWC 2018)
+3. MicroNeel: Combining NLP Tools to Perform Named Entity Detection and Linking on Microposts (Final Workshop 7 December 2016, Naples. 2016)
+4. Combining open source annotators for entity linking through weighted voting (SEM 2015)
+
 
 __Joint NER and EL__
 
