@@ -39,6 +39,7 @@ __Global Coherence__
 18. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) [[Paper](http://www.vldb.org/pvldb/vol13/p1035-lin.pdf)], with relation linking 🌟
 19. Joint Embedding in Named Entity Linking on Sentence Level [[Paper](https://arxiv.org/pdf/2002.04936.pdf)]
 20. Improving Entity Linking by Modeling Latent Relations between Mentions (ACL 2018) [[Paper](https://www.aclweb.org/anthology/P18-1148.pdf)]
+21. High Quality Candidate Generation and Sequential Graph Attention Network for Entity Linking (WWW 2020) [[Paper](https://dl.acm.org/doi/pdf/10.1145/3366423.3380146)], BERT+SeqGAT
 
 __Relax the Global Coherence Assumption__
 1. Joint entity linking with deep reinforcement learning (WWW 2019) [[Paper](https://arxiv.org/pdf/1902.00330.pdf)]
@@ -55,6 +56,8 @@ __Relax the Global Coherence Assumption__
 > * Then a score function is proposed to directly utilize the feature to compute the ranking score and do not need other additional inference steps
 6. Pair-Linking for Collective Entity Disambiguation: Two Could Be Better Than All (TKDE 2018) 🌟
 7. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) 🌟
+8. Joint Entity Linking for Web Tables with Hybrid Semantic Matching (ICCS 2020)
+> * Converts table entity linking into a sequence decision problem and uses hybrid semantic features to disambiguate the mentions in web tables
 
 Some related works:
 1. Evaluating the Impact of Knowledge Graph Context on Entity Disambiguation Models (CIKM 2020, short) [[Paper]](https://arxiv.org/pdf/2008.05190.pdf)
@@ -81,6 +84,7 @@ __Entity Linking with Type Info__
 6.  Joint learning of named entity recognition and entity linking. (ACL: Student Research Workshop, 2019)
 > * Multi-task learning using learned features by extending Stack-LSTM.
 > * Paper 3,4,5,6 rely on extensive annotation of the type of mentions
+7. 
 
 __Meta EL__
 Note: how to combine the outputs of multiple EL tools for providing a unified set of entity annotations?
