@@ -6,6 +6,7 @@ __Surveys and Analysis__
 > * a discussion of recent domain-independent (zero-shot) and cross-lingual EL approaches;
 > * a survey of EL applications to modeling word representations.
 3. Error analysis of the well known DeepED model [[Link](https://github.com/dalab/deep-ed)]
+4. Towards holistic Entity Linking: Survey and directions (Information Systems 2020) [[Link](https://www.sciencedirect.com/science/article/pii/S0306437920300958?casa_token=8iDZglH_xVgAAAAA:rHgcXMsLXdOCgSae1LEOH3Lc9LXEPyfcp9W40vRAIbEsPOxMWoAAHSi8q0M-ewkvpHWo5lB6czFS)]
 
 __General Papers__
 1. Zero-Shot Entity Linking by Reading Entity Descriptions (ACL 2019) [[Paper](https://www.aclweb.org/anthology/P19-1335.pdf)][[Code and Datasets](https://github.com/lajanugen/zeshel)]
