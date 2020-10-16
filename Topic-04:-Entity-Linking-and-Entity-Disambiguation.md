@@ -131,6 +131,10 @@ __Joint NER and EL__
 > * The main idea is to consider all possible spans as potential mentions and learn contextual similarity scores over their entity candidates that are useful for both MD and ED decisions.
 
 __Unlinkable Mention Predication__
+__General__
+1. No Noun Phrase Left Behind: Detecting and Typing Unlinkable Entities (EMNLP-ACL 2011)
+2. Entity Linking at Web Scale (AKBC-WEKEX 2012)
+> Explores handling these unlinkable entities over 3 steps: Detect Entities, Predict Types, Disambiguation
 
 __Unsupervised__
 1. Using encyclopedic knowledge for named entity disambiguation (2006) [[PDF](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/70.pdf)]
