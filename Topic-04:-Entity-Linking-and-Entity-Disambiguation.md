@@ -18,6 +18,11 @@ __General Papers__
 6. Pangloss: Fast Entity Linking in Noisy Text Environments (KDD 2018) [[Presentation](https://www.kdd.org/kdd2018/accepted-papers/view/pangloss-fast-entity-linking-in-noisy-text-environments)] 🌟
 7. THINKER - Entity Linking System for Turkish Language (TKDE 2018) 🌟
 8. SHINE+: A General Framework for Domain-Specific Entity Linking with Heterogeneous Information Networks (TKDE 2018) 🌟
+9. SVM ensembles for named entity disambiguation (Computing, 102(4), 2020) [[Paper](https://link.springer.com/article/10.1007/s00607-019-00748-x)]
+10. Attention-Based Joint Entity Linking with Entity Embedding (Information 10.2, 2019)
+11. Entity Disambiguation Leveraging Multi-Perspective Attention (IEEE Access 2019)
+12. CLEEK: A Chinese Long-text Corpus for Entity Linking (LREC 2020)
+13. A Novel Approach for Analyzing Entity Linking Between Words and Entities for a Knowledge Base Using an Attention-Based Bilinear Joint Learning and Weighted Summation Model (IEEE Access 2019)
 
 
 __Global Coherence__
@@ -42,6 +47,9 @@ __Global Coherence__
 19. Joint Embedding in Named Entity Linking on Sentence Level [[Paper](https://arxiv.org/pdf/2002.04936.pdf)]
 20. Improving Entity Linking by Modeling Latent Relations between Mentions (ACL 2018) [[Paper](https://www.aclweb.org/anthology/P18-1148.pdf)]
 21. High Quality Candidate Generation and Sequential Graph Attention Network for Entity Linking (WWW 2020) [[Paper](https://dl.acm.org/doi/pdf/10.1145/3366423.3380146)], BERT+SeqGAT
+22. A collective entity linking algorithm with parallel computing on large-scale knowledge base (The Journal of Supercomputing, 2020)
+23. A Novel Path-based Entity Relatedness Measure for Efficient Collective Entity Linking (ISWC 2020)
+
 
 __Relax the Global Coherence Assumption__
 1. Joint entity linking with deep reinforcement learning (WWW 2019) [[Paper](https://arxiv.org/pdf/1902.00330.pdf)]
@@ -63,6 +71,10 @@ __Relax the Global Coherence Assumption__
 > * Converts table entity linking into a sequence decision problem and uses hybrid semantic features to disambiguate the mentions in web tables
 10. Using Knowledge Base Semantics in Context-Aware Entity Linking (DocEng 2019) [[Paper](https://dl.acm.org/doi/pdf/10.1145/3342558.3345393)]
 > * Supervised CEL. Retained the sum, max@1,max@2 and max@3 as global contextual features, which can be seen as a kind of flexibility in selecting and aggregating the relatedness score.
+11. High Quality Candidate Generation and Sequential Graph Attention Network for Entity Linking (WWW 2020)
+> * Graph-based models treat all candidate entities equally which may introduce much noise information
+> * Sequence models can only observe previous referred entities, ignoring the relevance between the current mention and its subsequent entities
+> * Contribution: (1) propose a multi-strategy based candidate generation method to generate high recall candidate sets; (2) design a Sequential Graph Attention Network (SeqGAT) which combines the advantages of graph and sequence methods
 
 Some related works:
 1. Evaluating the Impact of Knowledge Graph Context on Entity Disambiguation Models (CIKM 2020, short) [[Paper]](https://arxiv.org/pdf/2008.05190.pdf)
