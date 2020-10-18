@@ -3,3 +3,5 @@
 
 Some Graph things
 1. On the Minimum Common Supergraph of Two Graphs
+
+#### NP Optimization Problems [[Link]](https://www8.cs.umu.se/kurser/TDBAfl/VT06/algorithms/COMPEND/COMPED19/COMPENDI.HTM)
