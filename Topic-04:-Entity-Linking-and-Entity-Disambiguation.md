@@ -57,8 +57,9 @@ __Relax the Global Coherence Assumption__
 > * Resorts to GNN to automatically decide the relevant linked nodes and then generate the global feature vector for every node.
 > * Then a score function is proposed to directly utilize the feature to compute the ranking score and do not need other additional inference steps
 6. Pair-Linking for Collective Entity Disambiguation: Two Could Be Better Than All (TKDE 2018) 🌟
-7. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) 🌟
-8. Joint Entity Linking for Web Tables with Hybrid Semantic Matching (ICCS 2020)
+7. CoNEREL: Collective Information Extraction in News Articles (SIGIR 2018, demo of Paper 6) [[Paper](https://dl.acm.org/doi/pdf/10.1145/3209978.3210165)]
+8. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) 🌟
+9. Joint Entity Linking for Web Tables with Hybrid Semantic Matching (ICCS 2020)
 > * Converts table entity linking into a sequence decision problem and uses hybrid semantic features to disambiguate the mentions in web tables
 
 Some related works:
