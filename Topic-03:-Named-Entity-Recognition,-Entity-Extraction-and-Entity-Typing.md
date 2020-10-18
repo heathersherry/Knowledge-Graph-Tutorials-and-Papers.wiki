@@ -1,4 +1,4 @@
-__Surveys___
+__Surveys__
 1. Named Entity extraction for Knowledge Graphs: A Literature Overview (IEEE Access 2019)
 2. A survey of named entity recognition and classification [[Paper](https://nlp.cs.nyu.edu/sekine/papers/li07.pdf)]
 3. A Survey on Deep Learning for Named Entity Recognition (TKDE 2018) [[Paper](https://www.researchgate.net/profile/Aixin_Sun/publication/339990379_A_Survey_on_Deep_Learning_for_Named_Entity_Recognition/links/5e78581c299bf1892c021d50/A-Survey-on-Deep-Learning-for-Named-Entity-Recognition.pdf)] 🌟
@@ -14,6 +14,7 @@ __General NER__
 8. Predicting Named Entity Location Using Twitter (ICDE 2018) [[PDF](https://ieeexplore.ieee.org/document/8509245)] prediction of the entity city-level location 🌟
 9. How to Invest my Time: Lessons from HITL Entity Extraction [[Presentation](https://www.kdd.org/kdd2019/accepted-papers/view/how-to-invest-my-time-lessons-from-hitl-entity-extraction), applied science track] (KDD 2019) 🌟
 10. BOND: Bert-Assisted Open-Domain Named Entity Recognition with Distant Supervision (KDD 2020) 🌟
+11. Adversarial Transfer for Named Entity Boundary Detection with Pointer Networks (IJCAI 2019) [[PDF](https://www.ijcai.org/Proceedings/2019/0702.pdf)]
 
 __Fine-grained NER or Entity Typing__
 1. Label Noise Reduction in Entity Typing by Heterogeneous Partial-Label Embedding [PLE, KDD 2016] fine-grained entity typing
