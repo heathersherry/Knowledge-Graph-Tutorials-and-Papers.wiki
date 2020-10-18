@@ -61,6 +61,8 @@ __Relax the Global Coherence Assumption__
 8. KBPearl: A Knowledge Base Population System Supported by Joint Entity and Relation Linking (VLDB 2020) 🌟
 9. Joint Entity Linking for Web Tables with Hybrid Semantic Matching (ICCS 2020)
 > * Converts table entity linking into a sequence decision problem and uses hybrid semantic features to disambiguate the mentions in web tables
+10. Using Knowledge Base Semantics in Context-Aware Entity Linking (DocEng 2019) [[Paper](https://dl.acm.org/doi/pdf/10.1145/3342558.3345393)]
+> * Supervised CEL. Retained the sum, max@1,max@2 and max@3 as global contextual features, which can be seen as a kind of flexibility in selecting and aggregating the relatedness score.
 
 Some related works:
 1. Evaluating the Impact of Knowledge Graph Context on Entity Disambiguation Models (CIKM 2020, short) [[Paper]](https://arxiv.org/pdf/2008.05190.pdf)
