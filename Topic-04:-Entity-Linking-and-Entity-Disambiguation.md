@@ -9,6 +9,12 @@ __Surveys and Analysis__
 4. Towards holistic Entity Linking: Survey and directions (Information Systems 2020) [[Link](https://www.sciencedirect.com/science/article/pii/S0306437920300958?casa_token=8iDZglH_xVgAAAAA:rHgcXMsLXdOCgSae1LEOH3Lc9LXEPyfcp9W40vRAIbEsPOxMWoAAHSi8q0M-ewkvpHWo5lB6czFS)]
 5. Neural Collective Entity Linking (COLING 2018) [[Paper](https://arxiv.org/pdf/1811.08603.pdf)]
 
+__Notes for Entity Linking__
+1. Candiate Entity Ranking: https://www.jianshu.com/p/90e2c7a5c9f5
+2. http://nlpprogress.com/english/entity_linking.html
+3. Recent Trend for Entity Linking [[Notes](https://github.com/izuna385/EntityLinking_RecentTrend)]
+
+
 __General Papers__
 1. Zero-Shot Entity Linking by Reading Entity Descriptions (ACL 2019) [[Paper](https://www.aclweb.org/anthology/P19-1335.pdf)][[Code and Datasets](https://github.com/lajanugen/zeshel)]
 2. Keyphrase Overlap Relatedness for Entity Disambiguation (CIKM 2012), LSH 🌟
@@ -187,8 +193,4 @@ __Entity Embeddings (Pre-trained)__
 3. Pre-trained embeddings [[Link](http://139.129.163.161/index/toolkits)]
 > * 100-dimention and 50-dimention, parsed by numpy.memmap. However, I can only read one float (instead of a vector) for each entity. No sure whether there is mistake.
 
-__Notes for Entity Linking__
-1. Candiate Entity Ranking: https://www.jianshu.com/p/90e2c7a5c9f5
-2. http://nlpprogress.com/english/entity_linking.html
-3. Recent Trend for Entity Linking [[Notes](https://github.com/izuna385/EntityLinking_RecentTrend)]
 
