@@ -10,9 +10,10 @@ __Surveys and Analysis__
 5. Neural Collective Entity Linking (COLING 2018) [[Paper](https://arxiv.org/pdf/1811.08603.pdf)]
 
 __Notes for Entity Linking__
-1. Candiate Entity Ranking: https://www.jianshu.com/p/90e2c7a5c9f5
-2. http://nlpprogress.com/english/entity_linking.html
+1. Candiate Entity Ranking [[Notes](https://www.jianshu.com/p/90e2c7a5c9f5)]
+2. NLP-progress for Entity Linking [[Notes](http://nlpprogress.com/english/entity_linking.html)]
 3. Recent Trend for Entity Linking [[Notes](https://github.com/izuna385/EntityLinking_RecentTrend)]
+4. Major Methods of Entity Linking [[Notes 1](http://pelhans.com/2019/02/22/entity_linking/)] [[Notes 2, check the appendices here](https://fyubang.com/2019/12/30/entity-linking/)]
 
 
 __General Papers__
@@ -149,7 +150,7 @@ __Joint NER and EL__
 > * An end-to-end differentiable neural EL model that jointly performs MD and ED, based on BERT, while eliminating external knowledge so that we can study the impact of external knowledge to the EL model.
 8. Noise-robust Named Entity Understanding for Virtual Assistants [[Paper](https://arxiv.org/pdf/2005.14408.pdf)]
 > * Combining NER and EL information in a joint reranking module for noisy spoken language queries in the context of a digital voice assistant, our proposed framework improves accuracy in both tasks.
-9. End-to-End Neural Entity Linking [[Paper](https://www.aclweb.org/anthology/K18-1050.pdf)]
+9. End-to-End Neural Entity Linking [[Paper](https://www.aclweb.org/anthology/K18-1050.pdf)] [[Code](https://github.com/dalab/end2end_neural_el)]
 > * The main idea is to consider all possible spans as potential mentions and learn contextual similarity scores over their entity candidates that are useful for both MD and ED decisions.
 
 __Unlinkable Mention Predication__
